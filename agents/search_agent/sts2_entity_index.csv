@@ -1,0 +1,2524 @@
+﻿entity_id,entity_type,canonical_entity,entity_key,comment_count
+1,,抉择,抉择,4
+2,CARD,##dom,CARD-##dom,1
+3,CARD,##pro,CARD-##pro,1
+4,CARD,##ro,CARD-##ro,1
+5,CARD,##ron,CARD-##ron,1
+6,CARD,##ry,CARD-##ry,1
+7,CARD,##s,CARD-##s,2
+8,CARD,##ure,CARD-##ure,1
+9,CARD,STS2,CARD-STS2,1
+10,CARD,di,CARD-di,1
+11,CARD,fu,CARD-fu,1
+12,CARD,t,CARD-t,1
+13,CARD,一回合无限次数出牌,CARD-一回合无限次数出牌,3
+14,CARD,七星,CARD-七星,1
+15,CARD,万 能,CARD-万 能,1
+16,CARD,三刃回旋镖,CARD-三刃回旋镖,2
+17,CARD,上 升 缓 冲,CARD-上 升 缓 冲,1
+18,CARD,上勾拳,CARD-上勾拳,3
+19,CARD,不 可 摧,CARD-不 可 摧,1
+20,CARD,不 屈,CARD-不 屈,4
+21,CARD,不 惑,CARD-不 惑,2
+22,CARD,不 死 不 休,CARD-不 死 不 休,1
+23,CARD,不 死 生 物,CARD-不 死 生 物,2
+24,CARD,不 老,CARD-不 老,1
+25,CARD,不休陀螺,CARD-不休陀螺,4
+26,CARD,不死,CARD-不死,85
+27,CARD,不起盾靠血量硬抗伤害,CARD-不起盾靠血量硬抗伤害,1
+28,CARD,专,CARD-专,2
+29,CARD,中和,CARD-中和,13
+30,CARD,串刺,CARD-串刺,3
+31,CARD,临,CARD-临,9
+32,CARD,主宰,CARD-主宰,18
+33,CARD,之,CARD-之,10
+34,CARD,之 光,CARD-之 光,1
+35,CARD,之 弈,CARD-之 弈,2
+36,CARD,之 火,CARD-之 火,1
+37,CARD,乞 讨,CARD-乞 讨,1
+38,CARD,乱 刀,CARD-乱 刀,1
+39,CARD,乱 斗,CARD-乱 斗,3
+40,CARD,乱战,CARD-乱战,4
+41,CARD,乳,CARD-乳,1
+42,CARD,了,CARD-了,1
+43,CARD,争,CARD-争,1
+44,CARD,云,CARD-云,3
+45,CARD,五,CARD-五,1
+46,CARD,亡 语,CARD-亡 语,2
+47,CARD,亡灵契约师,CARD-亡灵契约师,22
+48,CARD,交锋,CARD-交锋,5
+49,CARD,产,CARD-产,1
+50,CARD,享,CARD-享,1
+51,CARD,享 受,CARD-享 受,3
+52,CARD,亮剑,CARD-亮剑,62
+53,CARD,亮片,CARD-亮片,1
+54,CARD,人 形,CARD-人 形,1
+55,CARD,仆从俯冲,CARD-仆从俯冲,4
+56,CARD,仆从打击,CARD-仆从打击,1
+57,CARD,仇,CARD-仇,1
+58,CARD,以 血,CARD-以 血,1
+59,CARD,仪式兽,CARD-仪式兽,2
+60,CARD,仰,CARD-仰,3
+61,CARD,仰 面 视 君,CARD-仰 面 视 君,1
+62,CARD,任 危 机,CARD-任 危 机,1
+63,CARD,伏,CARD-伏,1
+64,CARD,伐,CARD-伐,3
+65,CARD,休 闲,CARD-休 闲,1
+66,CARD,众 怒,CARD-众 怒,1
+67,CARD,传承之锤,CARD-传承之锤,1
+68,CARD,伤口,CARD-伤口,75
+69,CARD,伴,CARD-伴,1
+70,CARD,伽马爆破,CARD-伽马爆破,2
+71,CARD,位,CARD-位,2
+72,CARD,低,CARD-低,1
+73,CARD,低语耳环,CARD-低语耳环,6
+74,CARD,余像,CARD-余像,3
+75,CARD,余烬,CARD-余烬,3
+76,CARD,佩尔之泪,CARD-佩尔之泪,1
+77,CARD,佩尔之眼,CARD-佩尔之眼,1
+78,CARD,依,CARD-依,1
+79,CARD,依 托,CARD-依 托,7
+80,CARD,侦 测,CARD-侦 测,1
+81,CARD,侵 蚀,CARD-侵 蚀,4
+82,CARD,保,CARD-保,1
+83,CARD,保 护,CARD-保 护,2
+84,CARD,信,CARD-信,2
+85,CARD,信 仰,CARD-信 仰,3
+86,CARD,信 任,CARD-信 任,1
+87,CARD,倍 率,CARD-倍 率,1
+88,CARD,倒映,CARD-倒映,1
+89,CARD,借,CARD-借,6
+90,CARD,借 预,CARD-借 预,1
+91,CARD,债务,CARD-债务,4
+92,CARD,倾 听,CARD-倾 听,1
+93,CARD,倾 泻 地 狱,CARD-倾 泻 地 狱,1
+94,CARD,倾泻,CARD-倾泻,4
+95,CARD,偏 差 偏,CARD-偏 差 偏,1
+96,CARD,偏 差 感 知,CARD-偏 差 感 知,1
+97,CARD,偏 差 证,CARD-偏 差 证,1
+98,CARD,偏 析,CARD-偏 析,1
+99,CARD,偏差认知,CARD-偏差认知,67
+100,CARD,偏折,CARD-偏折,35
+101,CARD,偶 像 大 师,CARD-偶 像 大 师,1
+102,CARD,偷窃草蜢,CARD-偷窃草蜢,2
+103,CARD,储君,CARD-储君,7
+104,CARD,催,CARD-催,1
+105,CARD,催 化 剂,CARD-催 化 剂,1
+106,CARD,傲,CARD-傲,3
+107,CARD,傲 慢,CARD-傲 慢,1
+108,CARD,傲 慢 与 偏 见,CARD-傲 慢 与 偏 见,1
+109,CARD,元,CARD-元,3
+110,CARD,元 神,CARD-元 神,1
+111,CARD,充电,CARD-充电,5
+112,CARD,先,CARD-先,1
+113,CARD,先制打击,CARD-先制打击,4
+114,CARD,光 之 霓 裳,CARD-光 之 霓 裳,1
+115,CARD,光 剑,CARD-光 剑,1
+116,CARD,光 效,CARD-光 效,1
+117,CARD,光子切割,CARD-光子切割,2
+118,CARD,克 隆 大 爆 炸,CARD-克 隆 大 爆 炸,1
+119,CARD,克隆,CARD-克隆,21
+120,CARD,全,CARD-全,1
+121,CARD,全 力,CARD-全 力,1
+122,CARD,全息影像,CARD-全息影像,4
+123,CARD,全身撞击,CARD-全身撞击,4
+124,CARD,共 创,CARD-共 创,1
+125,CARD,共 振,CARD-共 振,2
+126,CARD,具,CARD-具,2
+127,CARD,内 脏 切 除,CARD-内 脏 切 除,1
+128,CARD,内核加速,CARD-内核加速,8
+129,CARD,冢,CARD-冢,1
+130,CARD,冥 想,CARD-冥 想,2
+131,CARD,冯 虚,CARD-冯 虚,1
+132,CARD,冰 霜,CARD-冰 霜,3
+133,CARD,冰之长枪,CARD-冰之长枪,1
+134,CARD,冰寒,CARD-冰寒,4
+135,CARD,冰川,CARD-冰川,3
+136,CARD,冰雹风暴,CARD-冰雹风暴,2
+137,CARD,冲 击 波,CARD-冲 击 波,5
+138,CARD,冲刺,CARD-冲刺,8
+139,CARD,冲锋！！,CARD-冲锋！！,4
+140,CARD,决胜一击,CARD-决胜一击,1
+141,CARD,冷静头脑,CARD-冷静头脑,9
+142,CARD,冻 结 之 眼,CARD-冻 结 之 眼,1
+143,CARD,净化,CARD-净化,2
+144,CARD,准 备 妥 当,CARD-准 备 妥 当,1
+145,CARD,准 备 就,CARD-准 备 就,1
+146,CARD,准 备 就 绪,CARD-准 备 就 绪,1
+147,CARD,凌 迟,CARD-凌 迟,3
+148,CARD,凌虐,CARD-凌虐,1
+149,CARD,减 重,CARD-减 重,1
+150,CARD,凝 光,CARD-凝 光,1
+151,CARD,凡庸,CARD-凡庸,8
+152,CARD,凶恶,CARD-凶恶,3
+153,CARD,出 血,CARD-出 血,1
+154,CARD,出击,CARD-出击,3
+155,CARD,击 晕,CARD-击 晕,5
+156,CARD,击 骑,CARD-击 骑,1
+157,CARD,击倒,CARD-击倒,4
+158,CARD,击掌,CARD-击掌,3
+159,CARD,刀 烈 火,CARD-刀 烈 火,1
+160,CARD,刀刃之舞,CARD-刀刃之舞,10
+161,CARD,刀刃陷阱,CARD-刀刃陷阱,13
+162,CARD,刀扇,CARD-刀扇,4
+163,CARD,分 裂,CARD-分 裂,3
+164,CARD,分 身,CARD-分 身,2
+165,CARD,分 隔,CARD-分 隔,1
+166,CARD,分离,CARD-分离,7
+167,CARD,切割,CARD-切割,6
+168,CARD,切断,CARD-切断,11
+169,CARD,切肉刀,CARD-切肉刀,4
+170,CARD,划,CARD-划,1
+171,CARD,列,CARD-列,2
+172,CARD,创,CARD-创,29
+173,CARD,创 世 神,CARD-创 世 神,1
+174,CARD,创 伤,CARD-创 伤,1
+175,CARD,创 造 工 坊,CARD-创 造 工 坊,1
+176,CARD,创 飞,CARD-创 飞,1
+177,CARD,创世之柱,CARD-创世之柱,1
+178,CARD,创世纪,CARD-创世纪,3
+179,CARD,创造性AI,CARD-创造性AI,2
+180,CARD,初 始,CARD-初 始,1
+181,CARD,利爪,CARD-利爪,1
+182,CARD,刮 骨,CARD-刮 骨,1
+183,CARD,刮削,CARD-刮削,1
+184,CARD,刺 客 信 条,CARD-刺 客 信 条,1
+185,CARD,刺 挠,CARD-刺 挠,1
+186,CARD,刺 探,CARD-刺 探,1
+187,CARD,刺杀,CARD-刺杀,3
+188,CARD,前,CARD-前,1
+189,CARD,前 瞻,CARD-前 瞻,1
+190,CARD,剑 剑,CARD-剑 剑,1
+191,CARD,剑圣,CARD-剑圣,5
+192,CARD,剑柄打击,CARD-剑柄打击,98
+193,CARD,剥夺,CARD-剥夺,29
+194,CARD,割 裂,CARD-割 裂,3
+195,CARD,劈,CARD-劈,1
+196,CARD,动 力,CARD-动 力,1
+197,CARD,助,CARD-助,2
+198,CARD,劫掠,CARD-劫掠,16
+199,CARD,劫掠者刺客,CARD-劫掠者刺客,1
+200,CARD,势不可当,CARD-势不可当,2
+201,CARD,勒紧,CARD-勒紧,3
+202,CARD,勾,CARD-勾,2
+203,CARD,勾 史,CARD-勾 史,1
+204,CARD,匕,CARD-匕,2
+205,CARD,匕首雨,CARD-匕首雨,8
+206,CARD,化石追踪者,CARD-化石追踪者,1
+207,CARD,千 恋,CARD-千 恋,1
+208,CARD,华丽收场,CARD-华丽收场,31
+209,CARD,华彩,CARD-华彩,2
+210,CARD,博 弈,CARD-博 弈,1
+211,CARD,占,CARD-占,1
+212,CARD,占 位,CARD-占 位,9
+213,CARD,占 位 符,CARD-占 位 符,2
+214,CARD,占 卜,CARD-占 卜,3
+215,CARD,占 补,CARD-占 补,1
+216,CARD,卫 戍,CARD-卫 戍,2
+217,CARD,压 缩 散 射 炮,CARD-压 缩 散 射 炮,1
+218,CARD,压 身,CARD-压 身,1
+219,CARD,压制,CARD-压制,17
+220,CARD,压缩,CARD-压缩,70
+221,CARD,原,CARD-原,3
+222,CARD,原 神,CARD-原 神,1
+223,CARD,原初之爪,CARD-原初之爪,2
+224,CARD,原始力量,CARD-原始力量,5
+225,CARD,及 时,CARD-及 时,2
+226,CARD,友谊,CARD-友谊,3
+227,CARD,双 刀,CARD-双 刀,1
+228,CARD,双 相,CARD-双 相,1
+229,CARD,双持,CARD-双持,1
+230,CARD,双重打击,CARD-双重打击,4
+231,CARD,双重释放,CARD-双重释放,13
+232,CARD,反,CARD-反,1
+233,CARD,反 伤,CARD-反 伤,1
+234,CARD,反 叛,CARD-反 叛,1
+235,CARD,发 剑,CARD-发 剑,1
+236,CARD,发 射,CARD-发 射,1
+237,CARD,发 掘,CARD-发 掘,17
+238,CARD,发 掘 找,CARD-发 掘 找,1
+239,CARD,发 泄,CARD-发 泄,2
+240,CARD,发 热,CARD-发 热,1
+241,CARD,发 现 时 间,CARD-发 现 时 间,1
+242,CARD,发 觉,CARD-发 觉,2
+243,CARD,发 酵,CARD-发 酵,2
+244,CARD,发光水,CARD-发光水,2
+245,CARD,发条靴,CARD-发条靴,1
+246,CARD,发现,CARD-发现,683
+247,CARD,取回,CARD-取回,1
+248,CARD,受 击,CARD-受 击,3
+249,CARD,受 击 格 挡,CARD-受 击 格 挡,1
+250,CARD,受 精,CARD-受 精,1
+251,CARD,受 苦,CARD-受 苦,1
+252,CARD,受 虐 狂,CARD-受 虐 狂,1
+253,CARD,受伤,CARD-受伤,18
+254,CARD,叛 逆,CARD-叛 逆,1
+255,CARD,叛 逆 神 魂,CARD-叛 逆 神 魂,1
+256,CARD,叠 毒,CARD-叠 毒,1
+257,CARD,可,CARD-可,3
+258,CARD,可 回 收,CARD-可 回 收,1
+259,CARD,可 摧,CARD-可 摧,1
+260,CARD,可 逾 越 之,CARD-可 逾 越 之,1
+261,CARD,吊 戳,CARD-吊 戳,1
+262,CARD,吊杀,CARD-吊杀,34
+263,CARD,吊灯,CARD-吊灯,1
+264,CARD,同步,CARD-同步,77
+265,CARD,后,CARD-后,2
+266,CARD,后 仰,CARD-后 仰,1
+267,CARD,后空翻,CARD-后空翻,75
+268,CARD,向,CARD-向,1
+269,CARD,君权自授,CARD-君权自授,1
+270,CARD,君王之剑,CARD-君王之剑,47
+271,CARD,吝 啬,CARD-吝 啬,1
+272,CARD,吞,CARD-吞,1
+273,CARD,吞 噬 技,CARD-吞 噬 技,1
+274,CARD,吞 噬 者,CARD-吞 噬 者,2
+275,CARD,吞 存,CARD-吞 存,1
+276,CARD,吞噬暗影,CARD-吞噬暗影,4
+277,CARD,启动流程,CARD-启动流程,2
+278,CARD,吸 取,CARD-吸 取,1
+279,CARD,呕 吼,CARD-呕 吼,1
+280,CARD,味 觉,CARD-味 觉,2
+281,CARD,呼唤,CARD-呼唤,8
+282,CARD,命,CARD-命,2
+283,CARD,命运同担,CARD-命运同担,1
+284,CARD,咕嘟冒泡,CARD-咕嘟冒泡,1
+285,CARD,咬人卷轴,CARD-咬人卷轴,7
+286,CARD,哀 歌,CARD-哀 歌,1
+287,CARD,响指,CARD-响指,2
+288,CARD,唤起,CARD-唤起,17
+289,CARD,啃咬机,CARD-啃咬机,3
+290,CARD,喜,CARD-喜,2
+291,CARD,喷 射,CARD-喷 射,1
+292,CARD,喷 枪,CARD-喷 枪,1
+293,CARD,器,CARD-器,3
+294,CARD,噪 音,CARD-噪 音,1
+295,CARD,噬,CARD-噬,1
+296,CARD,噬 者,CARD-噬 者,1
+297,CARD,四 驱,CARD-四 驱,1
+298,CARD,四重释放,CARD-四重释放,2
+299,CARD,回 归,CARD-回 归,1
+300,CARD,回 旋,CARD-回 旋,2
+301,CARD,回响形态,CARD-回响形态,13
+302,CARD,回响斩击,CARD-回响斩击,2
+303,CARD,固 战 击,CARD-固 战 击,1
+304,CARD,固 斩 击,CARD-固 斩 击,1
+305,CARD,固 胀 肌,CARD-固 胀 肌,1
+306,CARD,固 障,CARD-固 障,2
+307,CARD,固 障 击,CARD-固 障 击,1
+308,CARD,固 障 棘 启,CARD-固 障 棘 启,1
+309,CARD,国,CARD-国,1
+310,CARD,圆顶礼帽,CARD-圆顶礼帽,1
+311,CARD,圣 化,CARD-圣 化,1
+312,CARD,地,CARD-地,6
+313,CARD,地 刺,CARD-地 刺,1
+314,CARD,地 域 狂 徒,CARD-地 域 狂 徒,1
+315,CARD,地 心,CARD-地 心,2
+316,CARD,地 狱 使 徒 使,CARD-地 狱 使 徒 使,1
+317,CARD,地 狱 形 态,CARD-地 狱 形 态,1
+318,CARD,地 狱 打 击,CARD-地 狱 打 击,2
+319,CARD,地 遣 兵,CARD-地 遣 兵,1
+320,CARD,地狱之刃,CARD-地狱之刃,1
+321,CARD,地狱狂徒,CARD-地狱狂徒,93
+322,CARD,均衡,CARD-均衡,59
+323,CARD,坏,CARD-坏,1
+324,CARD,坚 不 可 摧,CARD-坚 不 可 摧,1
+325,CARD,坚固钳子,CARD-坚固钳子,1
+326,CARD,坚定不移,CARD-坚定不移,7
+327,CARD,坚毅,CARD-坚毅,5
+328,CARD,坚韧之环,CARD-坚韧之环,1
+329,CARD,坟冢爆射,CARD-坟冢爆射,2
+330,CARD,坠,CARD-坠,1
+331,CARD,坠 落,CARD-坠 落,1
+332,CARD,坤,CARD-坤,1
+333,CARD,垂 直 同 步,CARD-垂 直 同 步,5
+334,CARD,埋 雷,CARD-埋 雷,1
+335,CARD,埋葬,CARD-埋葬,5
+336,CARD,堡 垒,CARD-堡 垒,1
+337,CARD,塔 卫,CARD-塔 卫,1
+338,CARD,增生,CARD-增生,1
+339,CARD,墨 刀,CARD-墨 刀,1
+340,CARD,墨 汁 刃,CARD-墨 汁 刃,1
+341,CARD,墨之刃,CARD-墨之刃,13
+342,CARD,墨影,CARD-墨影,1
+343,CARD,墨影幻灵,CARD-墨影幻灵,1
+344,CARD,壁垒,CARD-壁垒,25
+345,CARD,备,CARD-备,4
+346,CARD,备 弹,CARD-备 弹,1
+347,CARD,复 制 体,CARD-复 制 体,1
+348,CARD,复制药水,CARD-复制药水,3
+349,CARD,多,CARD-多,1
+350,CARD,夜 宴,CARD-夜 宴,1
+351,CARD,夜 磨 刀,CARD-夜 磨 刀,1
+352,CARD,夜魇,CARD-夜魇,4
+353,CARD,大 刀,CARD-大 刀,4
+354,CARD,大 剑,CARD-大 剑,25
+355,CARD,大 卫,CARD-大 卫,1
+356,CARD,大 唤,CARD-大 唤,1
+357,CARD,大 烧,CARD-大 烧,1
+358,CARD,大奖,CARD-大奖,3
+359,CARD,大爆炸,CARD-大爆炸,16
+360,CARD,天 使 之 翼,CARD-天 使 之 翼,1
+361,CARD,天 帝 之 锤,CARD-天 帝 之 锤,1
+362,CARD,天 灵,CARD-天 灵,1
+363,CARD,天 选 之 子,CARD-天 选 之 子,1
+364,CARD,天穹之力,CARD-天穹之力,1
+365,CARD,天选,CARD-天选,1
+366,CARD,天际钻头,CARD-天际钻头,2
+367,CARD,太 刀,CARD-太 刀,1
+368,CARD,夯,CARD-夯,1
+369,CARD,失 语,CARD-失 语,1
+370,CARD,失落之物,CARD-失落之物,1
+371,CARD,头 附 体,CARD-头 附 体,1
+372,CARD,头槌,CARD-头槌,5
+373,CARD,夷,CARD-夷,2
+374,CARD,夷 陵,CARD-夷 陵,1
+375,CARD,夹击,CARD-夹击,19
+376,CARD,夺 舍,CARD-夺 舍,1
+377,CARD,夺 魂,CARD-夺 魂,1
+378,CARD,女 仆,CARD-女 仆,1
+379,CARD,女 孩,CARD-女 孩,1
+380,CARD,女妖之嚎,CARD-女妖之嚎,89
+381,CARD,女王,CARD-女王,2
+382,CARD,妄 虚 之,CARD-妄 虚 之,1
+383,CARD,妙 剑,CARD-妙 剑,1
+384,CARD,妙计,CARD-妙计,46
+385,CARD,妥 协,CARD-妥 协,1
+386,CARD,姬,CARD-姬,1
+387,CARD,娇,CARD-娇,1
+388,CARD,嫉 妒,CARD-嫉 妒,1
+389,CARD,子弹时间,CARD-子弹时间,3
+390,CARD,孕 套,CARD-孕 套,1
+391,CARD,孢子心灵,CARD-孢子心灵,1
+392,CARD,孤,CARD-孤,1
+393,CARD,孤 丈 继,CARD-孤 丈 继,1
+394,CARD,孤 掌,CARD-孤 掌,5
+395,CARD,孤 掌 急 启 人,CARD-孤 掌 急 启 人,1
+396,CARD,孤 掌 技,CARD-孤 掌 技,1
+397,CARD,孤 杖,CARD-孤 杖,3
+398,CARD,孤 杖 技,CARD-孤 杖 技,1
+399,CARD,孤 璋,CARD-孤 璋,1
+400,CARD,孤 立 无 援,CARD-孤 立 无 援,1
+401,CARD,孤 转 疾 弃,CARD-孤 转 疾 弃,1
+402,CARD,孤注一掷,CARD-孤注一掷,3
+403,CARD,宁,CARD-宁,1
+404,CARD,宁 静,CARD-宁 静,5
+405,CARD,宇 宙 逃 避,CARD-宇 宙 逃 避,1
+406,CARD,宇宙冷漠,CARD-宇宙冷漠,2
+407,CARD,守,CARD-守,3
+408,CARD,守 夜 人,CARD-守 夜 人,1
+409,CARD,守 财,CARD-守 财,1
+410,CARD,守墓人,CARD-守墓人,13
+411,CARD,守护者,CARD-守护者,58
+412,CARD,完,CARD-完,3
+413,CARD,完美契合,CARD-完美契合,6
+414,CARD,完美打击,CARD-完美打击,25
+415,CARD,宙,CARD-宙,1
+416,CARD,宝 剑,CARD-宝 剑,3
+417,CARD,宝 藏,CARD-宝 藏,2
+418,CARD,实,CARD-实,1
+419,CARD,审判,CARD-审判,7
+420,CARD,寄生惧魔,CARD-寄生惧魔,2
+421,CARD,密,CARD-密,3
+422,CARD,富 贵,CARD-富 贵,1
+423,CARD,寒 霜 球,CARD-寒 霜 球,1
+424,CARD,寒流,CARD-寒流,5
+425,CARD,导,CARD-导,1
+426,CARD,封 神,CARD-封 神,2
+427,CARD,封 锁,CARD-封 锁,1
+428,CARD,封印王座,CARD-封印王座,9
+429,CARD,射 爆,CARD-射 爆,1
+430,CARD,小 刀 陷 阱,CARD-小 刀 陷 阱,1
+431,CARD,小 毒,CARD-小 毒,1
+432,CARD,小 红,CARD-小 红,1
+433,CARD,小 锤,CARD-小 锤,1
+434,CARD,小 黑,CARD-小 黑,1
+435,CARD,小刀,CARD-小刀,161
+436,CARD,尖啸,CARD-尖啸,6
+437,CARD,尘封魔典,CARD-尘封魔典,1
+438,CARD,就,CARD-就,2
+439,CARD,尸 爆 术,CARD-尸 爆 术,1
+440,CARD,尽,CARD-尽,1
+441,CARD,尾 刺,CARD-尾 刺,1
+442,CARD,展,CARD-展,1
+443,CARD,展 露,CARD-展 露,1
+444,CARD,屠 宰,CARD-屠 宰,1
+445,CARD,屠 戮 大 师,CARD-屠 戮 大 师,1
+446,CARD,履,CARD-履,1
+447,CARD,岿然不动,CARD-岿然不动,1
+448,CARD,崇拜,CARD-崇拜,5
+449,CARD,崩 坠,CARD-崩 坠,1
+450,CARD,巨 化,CARD-巨 化,1
+451,CARD,巨像,CARD-巨像,5
+452,CARD,巨大扭蛋,CARD-巨大扭蛋,3
+453,CARD,巨石,CARD-巨石,1
+454,CARD,巩固,CARD-巩固,24
+455,CARD,差 别,CARD-差 别,1
+456,CARD,希望灯塔,CARD-希望灯塔,7
+457,CARD,带,CARD-带,1
+458,CARD,带毒刺击,CARD-带毒刺击,6
+459,CARD,平,CARD-平,6
+460,CARD,平 静,CARD-平 静,5
+461,CARD,平 静 女,CARD-平 静 女,1
+462,CARD,幻 想,CARD-幻 想,1
+463,CARD,幻 觉,CARD-幻 觉,2
+464,CARD,幻影之刃,CARD-幻影之刃,2
+465,CARD,幻景,CARD-幻景,1
+466,CARD,幽魂形态,CARD-幽魂形态,9
+467,CARD,应急按钮,CARD-应急按钮,2
+468,CARD,座,CARD-座,4
+469,CARD,延 时 增 益,CARD-延 时 增 益,1
+470,CARD,开悟,CARD-开悟,2
+471,CARD,异 化,CARD-异 化,2
+472,CARD,异 常,CARD-异 常,1
+473,CARD,异 格,CARD-异 格,6
+474,CARD,异 色,CARD-异 色,2
+475,CARD,异螨,CARD-异螨,3
+476,CARD,式,CARD-式,4
+477,CARD,弓,CARD-弓,1
+478,CARD,引 爆,CARD-引 爆,1
+479,CARD,引导之星,CARD-引导之星,2
+480,CARD,引火,CARD-引火,4
+481,CARD,弱化之触,CARD-弱化之触,2
+482,CARD,弹回,CARD-弹回,1
+483,CARD,弹跳药瓶,CARD-弹跳药瓶,2
+484,CARD,强撑,CARD-强撑,2
+485,CARD,彗星,CARD-彗星,1
+486,CARD,形,CARD-形,3
+487,CARD,彩虹,CARD-彩虹,2
+488,CARD,彰,CARD-彰,1
+489,CARD,影 之 灵,CARD-影 之 灵,1
+490,CARD,彼岸一瞥,CARD-彼岸一瞥,4
+491,CARD,彼岸咆哮,CARD-彼岸咆哮,2
+492,CARD,征服者,CARD-征服者,8
+493,CARD,徒,CARD-徒,1
+494,CARD,御 剑,CARD-御 剑,1
+495,CARD,御 守,CARD-御 守,1
+496,CARD,御 空,CARD-御 空,2
+497,CARD,御 风,CARD-御 风,2
+498,CARD,御血术,CARD-御血术,7
+499,CARD,微 距,CARD-微 距,1
+500,CARD,微光,CARD-微光,3
+501,CARD,心,CARD-心,4
+502,CARD,心 之 壁,CARD-心 之 壁,1
+503,CARD,心 灵 绽 放,CARD-心 灵 绽 放,1
+504,CARD,心灵腐化,CARD-心灵腐化,2
+505,CARD,心灵震慑,CARD-心灵震慑,3
+506,CARD,必,CARD-必,1
+507,CARD,忆,CARD-忆,1
+508,CARD,忍,CARD-忍,4
+509,CARD,忍 战,CARD-忍 战,1
+510,CARD,忏 悔,CARD-忏 悔,4
+511,CARD,忘,CARD-忘,6
+512,CARD,忘 却,CARD-忘 却,1
+513,CARD,忤 逆,CARD-忤 逆,2
+514,CARD,忧郁,CARD-忧郁,2
+515,CARD,快速检索,CARD-快速检索,5
+516,CARD,念 念 不 忘,CARD-念 念 不 忘,1
+517,CARD,怀表,CARD-怀表,2
+518,CARD,急躁,CARD-急躁,2
+519,CARD,怨恨,CARD-怨恨,143
+520,CARD,怯 战,CARD-怯 战,1
+521,CARD,恋,CARD-恋,1
+522,CARD,恐 怖 黎 明,CARD-恐 怖 黎 明,1
+523,CARD,恐惧,CARD-恐惧,12
+524,CARD,恶魔形态,CARD-恶魔形态,10
+525,CARD,恸,CARD-恸,2
+526,CARD,悔 恨 275,CARD-悔 恨 275,1
+527,CARD,悔恨,CARD-悔恨,11
+528,CARD,悲 痛,CARD-悲 痛,1
+529,CARD,情 怀,CARD-情 怀,1
+530,CARD,惊 吓,CARD-惊 吓,1
+531,CARD,惊逃,CARD-惊逃,6
+532,CARD,惜 时,CARD-惜 时,1
+533,CARD,惩 罚,CARD-惩 罚,1
+534,CARD,想,CARD-想,1
+535,CARD,想 形 态,CARD-想 形 态,1
+536,CARD,愚行,CARD-愚行,4
+537,CARD,感 染 状 态,CARD-感 染 状 态,1
+538,CARD,感染,CARD-感染,65
+539,CARD,感染棱柱,CARD-感染棱柱,2
+540,CARD,愤 怒 形 态,CARD-愤 怒 形 态,2
+541,CARD,愤怒,CARD-愤怒,112
+542,CARD,愧疚,CARD-愧疚,1
+543,CARD,慌,CARD-慌,1
+544,CARD,慷慨捐助,CARD-慷慨捐助,6
+545,CARD,懒惰,CARD-懒惰,2
+546,CARD,成 就,CARD-成 就,1
+547,CARD,戒,CARD-戒,1
+548,CARD,战 争,CARD-战 争,2
+549,CARD,战 争 迷 雾,CARD-战 争 迷 雾,1
+550,CARD,战 吼,CARD-战 吼,2
+551,CARD,战 雷,CARD-战 雷,1
+552,CARD,战利品,CARD-战利品,3
+553,CARD,战斗专注,CARD-战斗专注,9
+554,CARD,战术大师,CARD-战术大师,55
+555,CARD,战栗,CARD-战栗,7
+556,CARD,战火铸就,CARD-战火铸就,2
+557,CARD,战略大师,CARD-战略大师,6
+558,CARD,战鼓,CARD-战鼓,6
+559,CARD,戟,CARD-戟,1
+560,CARD,戳击,CARD-戳击,2
+561,CARD,所向无敌,CARD-所向无敌,1
+562,CARD,手 术,CARD-手 术,1
+563,CARD,手 术 刀,CARD-手 术 刀,2
+564,CARD,手 术 工,CARD-手 术 工,1
+565,CARD,手钻,CARD-手钻,2
+566,CARD,打 磨,CARD-打 磨,1
+567,CARD,打击,CARD-打击,248
+568,CARD,打碎,CARD-打碎,4
+569,CARD,托举,CARD-托举,3
+570,CARD,执 契,CARD-执 契,1
+571,CARD,执迷,CARD-执迷,14
+572,CARD,扩容,CARD-扩容,14
+573,CARD,扫腿,CARD-扫腿,1
+574,CARD,扫荡射线,CARD-扫荡射线,5
+575,CARD,扭动虫,CARD-扭动虫,5
+576,CARD,扯碎,CARD-扯碎,2
+577,CARD,抉择,CARD-抉择,4
+578,CARD,抑 制,CARD-抑 制,1
+579,CARD,投 毒,CARD-投 毒,1
+580,CARD,投掷匕首,CARD-投掷匕首,4
+581,CARD,抖 音,CARD-抖 音,1
+582,CARD,抗,CARD-抗,1
+583,CARD,折 磨,CARD-折 磨,2
+584,CARD,折射,CARD-折射,1
+585,CARD,抛 光,CARD-抛 光,1
+586,CARD,抢,CARD-抢,3
+587,CARD,抢占先机,CARD-抢占先机,26
+588,CARD,护 甲 催 化 剂,CARD-护 甲 催 化 剂,1
+589,CARD,护卫,CARD-护卫,9
+590,CARD,护喉甲,CARD-护喉甲,2
+591,CARD,披 发,CARD-披 发,1
+592,CARD,披 巾 斩 棘,CARD-披 巾 斩 棘,1
+593,CARD,抱团,CARD-抱团,3
+594,CARD,拆卸,CARD-拆卸,2
+595,CARD,拉 胯,CARD-拉 胯,1
+596,CARD,拉 近,CARD-拉 近,1
+597,CARD,拍,CARD-拍,1
+598,CARD,拓 宽,CARD-拓 宽,1
+599,CARD,拓 展,CARD-拓 展,1
+600,CARD,拓 张,CARD-拓 张,1
+601,CARD,拖延,CARD-拖延,109
+602,CARD,招 手 女,CARD-招 手 女,1
+603,CARD,招 架 之 力,CARD-招 架 之 力,1
+604,CARD,招 笑,CARD-招 笑,1
+605,CARD,招架,CARD-招架,17
+606,CARD,拟 合,CARD-拟 合,1
+607,CARD,拟态,CARD-拟态,3
+608,CARD,拥 抱,CARD-拥 抱,2
+609,CARD,择,CARD-择,1
+610,CARD,拯 救 者,CARD-拯 救 者,1
+611,CARD,拳斗,CARD-拳斗,3
+612,CARD,挑衅,CARD-挑衅,6
+613,CARD,挖 掘,CARD-挖 掘,1
+614,CARD,挖 掘 宝 石,CARD-挖 掘 宝 石,1
+615,CARD,挖 矿,CARD-挖 矿,1
+616,CARD,挠 缠,CARD-挠 缠,1
+617,CARD,挡,CARD-挡,1
+618,CARD,挤,CARD-挤,1
+619,CARD,振 撑,CARD-振 撑,1
+620,CARD,挽 歌 时 间,CARD-挽 歌 时 间,1
+621,CARD,挽歌,CARD-挽歌,424
+622,CARD,捉,CARD-捉,3
+623,CARD,捐 赠,CARD-捐 赠,1
+624,CARD,捕 获,CARD-捕 获,2
+625,CARD,捕捉灵魂,CARD-捕捉灵魂,6
+626,CARD,损,CARD-损,1
+627,CARD,据,CARD-据,1
+628,CARD,捶 打,CARD-捶 打,2
+629,CARD,掌 祭,CARD-掌 祭,1
+630,CARD,掌 祭 祈 人,CARD-掌 祭 祈 人,1
+631,CARD,掘,CARD-掘,1
+632,CARD,接 收,CARD-接 收,1
+633,CARD,提 前 准 备,CARD-提 前 准 备,1
+634,CARD,提 斯,CARD-提 斯,1
+635,CARD,提 纯,CARD-提 纯,1
+636,CARD,握,CARD-握,1
+637,CARD,搅,CARD-搅,1
+638,CARD,搅 拌,CARD-搅 拌,2
+639,CARD,搏 击,CARD-搏 击,1
+640,CARD,搜 寻,CARD-搜 寻,1
+641,CARD,摄 魂,CARD-摄 魂,1
+642,CARD,摇,CARD-摇,1
+643,CARD,摇 曳,CARD-摇 曳,1
+644,CARD,摧 毁 者,CARD-摧 毁 者,1
+645,CARD,摧残,CARD-摧残,14
+646,CARD,撑 振,CARD-撑 振,2
+647,CARD,撕咬,CARD-撕咬,7
+648,CARD,撕碎,CARD-撕碎,3
+649,CARD,撕裂,CARD-撕裂,8
+650,CARD,播种,CARD-播种,2
+651,CARD,收 藏,CARD-收 藏,3
+652,CARD,收割,CARD-收割,67
+653,CARD,收集光辉,CARD-收集光辉,2
+654,CARD,攻,CARD-攻,1
+655,CARD,放 死,CARD-放 死,1
+656,CARD,放 生,CARD-放 生,1
+657,CARD,放 空,CARD-放 空,3
+658,CARD,放 空 大 脑,CARD-放 空 大 脑,1
+659,CARD,放 飞,CARD-放 飞,4
+660,CARD,放松,CARD-放松,75
+661,CARD,放电异虾,CARD-放电异虾,1
+662,CARD,放血,CARD-放血,90
+663,CARD,故,CARD-故,2
+664,CARD,故 障,CARD-故 障,3
+665,CARD,救,CARD-救,1
+666,CARD,敢,CARD-敢,2
+667,CARD,散射炮,CARD-散射炮,8
+668,CARD,敬 业,CARD-敬 业,1
+669,CARD,斩 杀,CARD-斩 杀,1
+670,CARD,旋转工艺,CARD-旋转工艺,2
+671,CARD,旋风斩,CARD-旋风斩,19
+672,CARD,无 瑕,CARD-无 瑕,1
+673,CARD,无 畏 契 约,CARD-无 畏 契 约,1
+674,CARD,无 能,CARD-无 能,1
+675,CARD,无处可逃,CARD-无处可逃,4
+676,CARD,无尽刀刃,CARD-无尽刀刃,4
+677,CARD,无情猛攻,CARD-无情猛攻,1
+678,CARD,无惧疼痛,CARD-无惧疼痛,4
+679,CARD,无色药水,CARD-无色药水,3
+680,CARD,既,CARD-既,1
+681,CARD,既定事项,CARD-既定事项,1
+682,CARD,日,CARD-日,3
+683,CARD,日 晷,CARD-日 晷,1
+684,CARD,早有准备,CARD-早有准备,170
+685,CARD,时,CARD-时,7
+686,CARD,时 光,CARD-时 光,1
+687,CARD,时 刻,CARD-时 刻,1
+688,CARD,时 空,CARD-时 空,1
+689,CARD,时 空 陷 阱,CARD-时 空 陷 阱,1
+690,CARD,时 间 吞 噬 器,CARD-时 间 吞 噬 器,1
+691,CARD,时 间 吸 收,CARD-时 间 吸 收,1
+692,CARD,时 间 杀,CARD-时 间 杀,1
+693,CARD,时 间 消 失,CARD-时 间 消 失,1
+694,CARD,时 间 消 失 术,CARD-时 间 消 失 术,1
+695,CARD,时 间 窃 取,CARD-时 间 窃 取,1
+696,CARD,时 间 黑 洞,CARD-时 间 黑 洞,1
+697,CARD,明耀打击,CARD-明耀打击,4
+698,CARD,星 光,CARD-星 光,1
+699,CARD,星 尘 粒 子,CARD-星 尘 粒 子,1
+700,CARD,星 怒,CARD-星 怒,2
+701,CARD,星 空 之 蛆,CARD-星 空 之 蛆,1
+702,CARD,星 轨,CARD-星 轨,2
+703,CARD,星位序列,CARD-星位序列,45
+704,CARD,星尘,CARD-星尘,43
+705,CARD,星界脉冲,CARD-星界脉冲,1
+706,CARD,星系仪,CARD-星系仪,1
+707,CARD,显,CARD-显,1
+708,CARD,晕 厥,CARD-晕 厥,1
+709,CARD,晕眩,CARD-晕眩,118
+710,CARD,晤,CARD-晤,1
+711,CARD,暗 影 冷 却,CARD-暗 影 冷 却,1
+712,CARD,暗 戳 戳,CARD-暗 戳 戳,1
+713,CARD,暗影步,CARD-暗影步,7
+714,CARD,暴 食,CARD-暴 食,1
+715,CARD,暴政,CARD-暴政,1
+716,CARD,暴涨,CARD-暴涨,19
+717,CARD,暴走,CARD-暴走,5
+718,CARD,暴露,CARD-暴露,40
+719,CARD,暴风雨,CARD-暴风雨,8
+720,CARD,月,CARD-月,1
+721,CARD,月 影,CARD-月 影,3
+722,CARD,月 计,CARD-月 计,1
+723,CARD,有,CARD-有,2
+724,CARD,服,CARD-服,1
+725,CARD,望,CARD-望,1
+726,CARD,未 决,CARD-未 决,1
+727,CARD,未掘宝石,CARD-未掘宝石,20
+728,CARD,末日降临,CARD-末日降临,2
+729,CARD,本能,CARD-本能,1
+730,CARD,本能反应,CARD-本能反应,25
+731,CARD,术,CARD-术,6
+732,CARD,机,CARD-机,1
+733,CARD,杀 戮,CARD-杀 戮,1
+734,CARD,杀灭,CARD-杀灭,5
+735,CARD,杂 交,CARD-杂 交,1
+736,CARD,杂 技 之 死,CARD-杂 技 之 死,1
+737,CARD,杂 技 形 态,CARD-杂 技 形 态,1
+738,CARD,杂 技 计 算,CARD-杂 技 计 算,1
+739,CARD,杂技,CARD-杂技,1117
+740,CARD,杂耍,CARD-杂耍,9
+741,CARD,杖,CARD-杖,6
+742,CARD,条,CARD-条,1
+743,CARD,条 件 反 射,CARD-条 件 反 射,1
+744,CARD,来生,CARD-来生,9
+745,CARD,极 冻,CARD-极 冻,1
+746,CARD,极 限,CARD-极 限,1
+747,CARD,构 矢 平,CARD-构 矢 平,1
+748,CARD,构 造,CARD-构 造,1
+749,CARD,柔 棒,CARD-柔 棒,1
+750,CARD,柔 软,CARD-柔 软,3
+751,CARD,柔 韧,CARD-柔 韧,2
+752,CARD,树 枝,CARD-树 枝,1
+753,CARD,核,CARD-核,1
+754,CARD,核 爆,CARD-核 爆,1
+755,CARD,根除,CARD-根除,12
+756,CARD,档,CARD-档,1
+757,CARD,桥,CARD-桥,1
+758,CARD,梦,CARD-梦,1
+759,CARD,梭 时,CARD-梭 时,1
+760,CARD,棋子,CARD-棋子,1
+761,CARD,棱,CARD-棱,1
+762,CARD,概 率,CARD-概 率,1
+763,CARD,榨取,CARD-榨取,1
+764,CARD,榴,CARD-榴,1
+765,CARD,横 跨,CARD-横 跨,1
+766,CARD,横祸,CARD-横祸,1
+767,CARD,欲 借 时 间,CARD-欲 借 时 间,1
+768,CARD,欺 诈 之 地,CARD-欺 诈 之 地,1
+769,CARD,欺凌,CARD-欺凌,3
+770,CARD,步 履,CARD-步 履,1
+771,CARD,武 魂,CARD-武 魂,1
+772,CARD,武器库,CARD-武器库,7
+773,CARD,武装,CARD-武装,6
+774,CARD,死 亡 搁 浅,CARD-死 亡 搁 浅,1
+775,CARD,死 亡 收 割,CARD-死 亡 收 割,2
+776,CARD,死 亡 细 胞,CARD-死 亡 细 胞,3
+777,CARD,死 割,CARD-死 割,22
+778,CARD,死亡之舞,CARD-死亡之舞,40
+779,CARD,死亡使者,CARD-死亡使者,3
+780,CARD,死亡行军,CARD-死亡行军,6
+781,CARD,死神形态,CARD-死神形态,2
+782,CARD,死者苏生,CARD-死者苏生,3
+783,CARD,残 暴,CARD-残 暴,1
+784,CARD,残 杀,CARD-残 杀,1
+785,CARD,残影,CARD-残影,8
+786,CARD,殖,CARD-殖,1
+787,CARD,毁 灭 先 子 星,CARD-毁 灭 先 子 星,1
+788,CARD,毒 液,CARD-毒 液,1
+789,CARD,毒 液 波,CARD-毒 液 波,1
+790,CARD,毒 液 突 击,CARD-毒 液 突 击,1
+791,CARD,毒 苟,CARD-毒 苟,1
+792,CARD,毒性爆发,CARD-毒性爆发,4
+793,CARD,毒素,CARD-毒素,9
+794,CARD,毒药水,CARD-毒药水,3
+795,CARD,毒雾,CARD-毒雾,5
+796,CARD,毫 安,CARD-毫 安,1
+797,CARD,气 晕,CARD-气 晕,1
+798,CARD,永 初,CARD-永 初,1
+799,CARD,永冻冰晶,CARD-永冻冰晶,1
+800,CARD,永恒铠甲,CARD-永恒铠甲,5
+801,CARD,污 染,CARD-污 染,1
+802,CARD,污浊药水,CARD-污浊药水,4
+803,CARD,污秽攻击,CARD-污秽攻击,1
+804,CARD,沉,CARD-沉,2
+805,CARD,沉 淀,CARD-沉 淀,1
+806,CARD,沐,CARD-沐,1
+807,CARD,没抽到好牌,CARD-没抽到好牌,1
+808,CARD,治 疗,CARD-治 疗,1
+809,CARD,泄,CARD-泄,1
+810,CARD,泉水,CARD-泉水,1
+811,CARD,法 术 迸 发,CARD-法 术 迸 发,1
+812,CARD,波 天,CARD-波 天,1
+813,CARD,波 粒,CARD-波 粒,1
+814,CARD,波纹水盆,CARD-波纹水盆,1
+815,CARD,注能,CARD-注能,34
+816,CARD,泪,CARD-泪,1
+817,CARD,泪 珠,CARD-泪 珠,1
+818,CARD,洁净,CARD-洁净,4
+819,CARD,活 化,CARD-活 化,1
+820,CARD,活 塞,CARD-活 塞,1
+821,CARD,活力,CARD-活力,7
+822,CARD,流光溢彩,CARD-流光溢彩,3
+823,CARD,流星锤,CARD-流星锤,1
+824,CARD,流星雨,CARD-流星雨,1
+825,CARD,浓 缩,CARD-浓 缩,1
+826,CARD,浩 劫,CARD-浩 劫,1
+827,CARD,涂毒,CARD-涂毒,6
+828,CARD,涅 槃,CARD-涅 槃,1
+829,CARD,涅奥之怒,CARD-涅奥之怒,3
+830,CARD,消 灭 时 间,CARD-消 灭 时 间,1
+831,CARD,涌,CARD-涌,1
+832,CARD,涡 轮 增 压,CARD-涡 轮 增 压,1
+833,CARD,涡旋,CARD-涡旋,6
+834,CARD,涤 荡,CARD-涤 荡,1
+835,CARD,润 滑,CARD-润 滑,1
+836,CARD,液态记忆,CARD-液态记忆,1
+837,CARD,淬炼刀刃,CARD-淬炼刀刃,2
+838,CARD,混 乱,CARD-混 乱,2
+839,CARD,混沌,CARD-混沌,1
+840,CARD,添 材,CARD-添 材,3
+841,CARD,添 足,CARD-添 足,1
+842,CARD,添柴,CARD-添柴,161
+843,CARD,添水,CARD-添水,1
+844,CARD,清淤,CARD-清淤,2
+845,CARD,渎 神,CARD-渎 神,1
+846,CARD,渡,CARD-渡,1
+847,CARD,温,CARD-温,3
+848,CARD,湮灭,CARD-湮灭,16
+849,CARD,溢 出,CARD-溢 出,1
+850,CARD,滑 溜 粘 液,CARD-滑 溜 粘 液,1
+851,CARD,漂 泊,CARD-漂 泊,1
+852,CARD,漆 黑 离 子,CARD-漆 黑 离 子,1
+853,CARD,漆黑,CARD-漆黑,18
+854,CARD,漠,CARD-漠,1
+855,CARD,潮,CARD-潮,1
+856,CARD,激,CARD-激,1
+857,CARD,激 光,CARD-激 光,1
+858,CARD,激 发,CARD-激 发,2
+859,CARD,激 契,CARD-激 契,1
+860,CARD,激 波,CARD-激 波,1
+861,CARD,激 荡,CARD-激 荡,1
+862,CARD,瀑,CARD-瀑,1
+863,CARD,火 堆,CARD-火 堆,1
+864,CARD,火 箭 飞 踢,CARD-火 箭 飞 踢,1
+865,CARD,火 箭 高 速,CARD-火 箭 高 速,1
+866,CARD,火焰屏障,CARD-火焰屏障,5
+867,CARD,火焰药水,CARD-火焰药水,1
+868,CARD,火箭,CARD-火箭,3
+869,CARD,火箭飞拳,CARD-火箭飞拳,3
+870,CARD,灭 霸,CARD-灭 霸,1
+871,CARD,灰烬打击,CARD-灰烬打击,6
+872,CARD,灵 光,CARD-灵 光,3
+873,CARD,灵 动 寄 托,CARD-灵 动 寄 托,1
+874,CARD,灵 动 计,CARD-灵 动 计,1
+875,CARD,灵 机,CARD-灵 机,1
+876,CARD,灵 魂 产 出,CARD-灵 魂 产 出,1
+877,CARD,灵 魂 粘 液,CARD-灵 魂 粘 液,1
+878,CARD,灵 魂 纠 缠,CARD-灵 魂 纠 缠,1
+879,CARD,灵体,CARD-灵体,24
+880,CARD,灵动步法,CARD-灵动步法,2
+881,CARD,灵巧,CARD-灵巧,5
+882,CARD,灵魂,CARD-灵魂,330
+883,CARD,灵魂之力,CARD-灵魂之力,5
+884,CARD,灵魂嫁接者,CARD-灵魂嫁接者,1
+885,CARD,灵魂风暴,CARD-灵魂风暴,3
+886,CARD,灼伤,CARD-灼伤,16
+887,CARD,灾祸,CARD-灾祸,4
+888,CARD,炎 拳,CARD-炎 拳,1
+889,CARD,炫 迈,CARD-炫 迈,1
+890,CARD,炮 仗,CARD-炮 仗,1
+891,CARD,炸弹,CARD-炸弹,4
+892,CARD,炼制药水,CARD-炼制药水,2
+893,CARD,炽 烈,CARD-炽 烈,1
+894,CARD,烁 灭,CARD-烁 灭,1
+895,CARD,烈 火,CARD-烈 火,1
+896,CARD,烈 火 刀,CARD-烈 火 刀,1
+897,CARD,烘焙手套,CARD-烘焙手套,3
+898,CARD,烙印,CARD-烙印,3
+899,CARD,烟 雾,CARD-烟 雾,3
+900,CARD,烟 雾 弥 漫,CARD-烟 雾 弥 漫,3
+901,CARD,烟囱,CARD-烟囱,1
+902,CARD,烫嘴可可,CARD-烫嘴可可,2
+903,CARD,热,CARD-热,1
+904,CARD,热 情,CARD-热 情,1
+905,CARD,热 熔,CARD-热 熔,1
+906,CARD,热修复,CARD-热修复,177
+907,CARD,焖 烩,CARD-焖 烩,1
+908,CARD,焚烧,CARD-焚烧,11
+909,CARD,無 盡,CARD-無 盡,1
+910,CARD,焦 虑,CARD-焦 虑,2
+911,CARD,焰,CARD-焰,1
+912,CARD,焰 火,CARD-焰 火,1
+913,CARD,煎 炸,CARD-煎 炸,1
+914,CARD,煎 饼 打 击,CARD-煎 饼 打 击,1
+915,CARD,煤灰,CARD-煤灰,1
+916,CARD,熔 炼,CARD-熔 炼,2
+917,CARD,熔炉,CARD-熔炉,5
+918,CARD,熔融之拳,CARD-熔融之拳,4
+919,CARD,燃 尽,CARD-燃 尽,2
+920,CARD,燃 油,CARD-燃 油,1
+921,CARD,燃 烧 殆 尽,CARD-燃 烧 殆 尽,1
+922,CARD,燃料,CARD-燃料,5
+923,CARD,燃烧,CARD-燃烧,15
+924,CARD,燃烧之血,CARD-燃烧之血,3
+925,CARD,燃烧契约,CARD-燃烧契约,17
+926,CARD,燔 祭,CARD-燔 祭,3
+927,CARD,爆 浆,CARD-爆 浆,1
+928,CARD,爆发,CARD-爆发,85
+929,CARD,爪击,CARD-爪击,10
+930,CARD,牢,CARD-牢,2
+931,CARD,物,CARD-物,1
+932,CARD,牺牲,CARD-牺牲,12
+933,CARD,状,CARD-状,1
+934,CARD,狂 化,CARD-狂 化,1
+935,CARD,狂 喜,CARD-狂 喜,1
+936,CARD,狂 塞,CARD-狂 塞,1
+937,CARD,狂 暴,CARD-狂 暴,4
+938,CARD,狂 暴 形 态,CARD-狂 暴 形 态,1
+939,CARD,狂 潮,CARD-狂 潮,1
+940,CARD,狂 澜,CARD-狂 澜,2
+941,CARD,狂 碎,CARD-狂 碎,1
+942,CARD,狂 骨,CARD-狂 骨,1
+943,CARD,狂乱逃离,CARD-狂乱逃离,11
+944,CARD,狂宴,CARD-狂宴,2
+945,CARD,狂怒,CARD-狂怒,21
+946,CARD,狙 击,CARD-狙 击,2
+947,CARD,狩猎,CARD-狩猎,7
+948,CARD,独 舞,CARD-独 舞,1
+949,CARD,独白,CARD-独白,1
+950,CARD,狰 狞,CARD-狰 狞,1
+951,CARD,狱火,CARD-狱火,1
+952,CARD,猎杀者,CARD-猎杀者,1
+953,CARD,猛 虎,CARD-猛 虎,1
+954,CARD,猛扑,CARD-猛扑,10
+955,CARD,猛晃,CARD-猛晃,3
+956,CARD,猪 剑,CARD-猪 剑,1
+957,CARD,玉 足,CARD-玉 足,2
+958,CARD,玉之剑,CARD-玉之剑,4
+959,CARD,王 者 之 剑,CARD-王 者 之 剑,4
+960,CARD,王之凝视,CARD-王之凝视,5
+961,CARD,王国资产,CARD-王国资产,1
+962,CARD,王室印章,CARD-王室印章,1
+963,CARD,王者之拳,CARD-王者之拳,1
+964,CARD,玫 丽,CARD-玫 丽,1
+965,CARD,玫 丽 可,CARD-玫 丽 可,1
+966,CARD,环绕轨道,CARD-环绕轨道,11
+967,CARD,玷污,CARD-玷污,2
+968,CARD,球,CARD-球,1
+969,CARD,球状闪电,CARD-球状闪电,14
+970,CARD,璀 璨,CARD-璀 璨,1
+971,CARD,瓦解,CARD-瓦解,1
+972,CARD,瓶,CARD-瓶,1
+973,CARD,瓶装潜能,CARD-瓶装潜能,1
+974,CARD,生 死 劫,CARD-生 死 劫,1
+975,CARD,生 死 狙 击,CARD-生 死 狙 击,1
+976,CARD,生 殖 器,CARD-生 殖 器,2
+977,CARD,生 殖 崇 拜,CARD-生 殖 崇 拜,2
+978,CARD,生产制造,CARD-生产制造,143
+979,CARD,生存者,CARD-生存者,6
+980,CARD,电 流 形 态,CARD-电 流 形 态,1
+981,CARD,电 流 推 动,CARD-电 流 推 动,1
+982,CARD,电 流 相 声,CARD-电 流 相 声,4
+983,CARD,电 流 相 我,CARD-电 流 相 我,1
+984,CARD,电 流 相 机,CARD-电 流 相 机,1
+985,CARD,电 流 相 荷,CARD-电 流 相 荷,1
+986,CARD,电 涌,CARD-电 涌,1
+987,CARD,电 由 相 生 神,CARD-电 由 相 生 神,1
+988,CARD,电 电,CARD-电 电,1
+989,CARD,电 电 流,CARD-电 电 流,1
+990,CARD,电 电 流 电 流 相,CARD-电 电 流 电 流 相,1
+991,CARD,电 电 电,CARD-电 电 电,1
+992,CARD,电 电 电 电 电 电 电 流 流 流 流 流 流 流 流 相 相 相 相 相 相 相 相 生,CARD-电 电 电 电 电 电 电 流 流 流 流 流 流 流 流 相 相 相 相 相 相 相 相 生,1
+993,CARD,电 电 电 电 电 电 电 电 电 电 电 电 电 电 电 流 流 流 流 流 流 流 流 流 流 流 流 流 流 流 流 相 相 相 相 相 相 相 相 相 相 相 相 相 相 相 相 生,CARD-电 电 电 电 电 电 电 电 电 电 电 电 电 电 电 流 流 流 流 流 流 流 流 流 流 流 流 流 流 流 流 相 相 相 相 相 相 相 相 相 相 相 相 相 相 相 相 生,1
+994,CARD,电击,CARD-电击,1
+995,CARD,电流相生,CARD-电流相生,181
+996,CARD,电球头,CARD-电球头,1
+997,CARD,画,CARD-画,1
+998,CARD,界,CARD-界,1
+999,CARD,疑虑,CARD-疑虑,4
+1000,CARD,疗 毒,CARD-疗 毒,1
+1001,CARD,疯 狂 结 茧,CARD-疯 狂 结 茧,1
+1002,CARD,疾 弃,CARD-疾 弃,1
+1003,CARD,痛 楚 印 记,CARD-痛 楚 印 记,1
+1004,CARD,痛 苦,CARD-痛 苦,1
+1005,CARD,痛击,CARD-痛击,26
+1006,CARD,痛殴,CARD-痛殴,16
+1007,CARD,痹,CARD-痹,1
+1008,CARD,瘟 疫 波,CARD-瘟 疫 波,1
+1009,CARD,瘴 寂 弃 刃,CARD-瘴 寂 弃 刃,1
+1010,CARD,癫狂之触,CARD-癫狂之触,4
+1011,CARD,白 色,CARD-白 色,2
+1012,CARD,盛 怒,CARD-盛 怒,8
+1013,CARD,直 伤,CARD-直 伤,1
+1014,CARD,相,CARD-相,1
+1015,CARD,相 思,CARD-相 思,5
+1016,CARD,相 生 神,CARD-相 生 神,1
+1017,CARD,相 相,CARD-相 相,1
+1018,CARD,相信着你,CARD-相信着你,10
+1019,CARD,省,CARD-省,1
+1020,CARD,眉,CARD-眉,2
+1021,CARD,真 言,CARD-真 言,1
+1022,CARD,真理石板,CARD-真理石板,1
+1023,CARD,眼 形 态,CARD-眼 形 态,1
+1024,CARD,眼部攻击,CARD-眼部攻击,1
+1025,CARD,睡眠不佳,CARD-睡眠不佳,2
+1026,CARD,瞄 准 倍,CARD-瞄 准 倍,1
+1027,CARD,矛,CARD-矛,1
+1028,CARD,知,CARD-知,3
+1029,CARD,知识恶魔,CARD-知识恶魔,1
+1030,CARD,石之剑,CARD-石之剑,2
+1031,CARD,破 刀,CARD-破 刀,1
+1032,CARD,破 剑,CARD-破 剑,2
+1033,CARD,破 壁,CARD-破 壁,1
+1034,CARD,破击,CARD-破击,14
+1035,CARD,破灭,CARD-破灭,3
+1036,CARD,硬 化,CARD-硬 化,2
+1037,CARD,确,CARD-确,2
+1038,CARD,确 认,CARD-确 认,4
+1039,CARD,碎 境,CARD-碎 境,1
+1040,CARD,碎 牙,CARD-碎 牙,1
+1041,CARD,碎屑,CARD-碎屑,6
+1042,CARD,碎片整理,CARD-碎片整理,5
+1043,CARD,碎骨,CARD-碎骨,1
+1044,CARD,碑,CARD-碑,1
+1045,CARD,碰,CARD-碰,1
+1046,CARD,碰撞轨迹,CARD-碰撞轨迹,1
+1047,CARD,磁 场,CARD-磁 场,1
+1048,CARD,磁 轨 炮,CARD-磁 轨 炮,1
+1049,CARD,磨 剑,CARD-磨 剑,1
+1050,CARD,磨 时 间,CARD-磨 时 间,1
+1051,CARD,磨刀石,CARD-磨刀石,1
+1052,CARD,磨蚀,CARD-磨蚀,4
+1053,CARD,祈 祷,CARD-祈 祷,1
+1054,CARD,祛 魅,CARD-祛 魅,1
+1055,CARD,祝 福,CARD-祝 福,1
+1056,CARD,神 交,CARD-神 交,1
+1057,CARD,神 圣,CARD-神 圣,1
+1058,CARD,神化,CARD-神化,34
+1059,CARD,祭 启,CARD-祭 启,2
+1060,CARD,祭 天,CARD-祭 天,1
+1061,CARD,祭 旗,CARD-祭 旗,7
+1062,CARD,祭 旗 人,CARD-祭 旗 人,1
+1063,CARD,祭 祈,CARD-祭 祈,4
+1064,CARD,祭 祈 人,CARD-祭 祈 人,1
+1065,CARD,祭 膝,CARD-祭 膝,1
+1066,CARD,祭品,CARD-祭品,61
+1067,CARD,祷,CARD-祷,1
+1068,CARD,禁 锢 牢 笼,CARD-禁 锢 牢 笼,1
+1069,CARD,禁忌魔典,CARD-禁忌魔典,7
+1070,CARD,离 子 墙,CARD-离 子 墙,2
+1071,CARD,秘,CARD-秘,1
+1072,CARD,积,CARD-积,1
+1073,CARD,移除卡牌,CARD-移除卡牌,1
+1074,CARD,稳定,CARD-稳定,2
+1075,CARD,究极打击,CARD-究极打击,1
+1076,CARD,空 虚,CARD-空 虚,1
+1077,CARD,空 降,CARD-空 降,1
+1078,CARD,突 击 步 枪,CARD-突 击 步 枪,1
+1079,CARD,突 变 体,CARD-突 变 体,2
+1080,CARD,突 破 天 际,CARD-突 破 天 际,1
+1081,CARD,突 破 极 限,CARD-突 破 极 限,1
+1082,CARD,突 跃,CARD-突 跃,1
+1083,CARD,突然一拳,CARD-突然一拳,1
+1084,CARD,突破,CARD-突破,42
+1085,CARD,窃,CARD-窃,1
+1086,CARD,窥 视,CARD-窥 视,1
+1087,CARD,立,CARD-立,1
+1088,CARD,立 绘,CARD-立 绘,1
+1089,CARD,笔,CARD-笔,1
+1090,CARD,笔 刷,CARD-笔 刷,1
+1091,CARD,笨拙,CARD-笨拙,1
+1092,CARD,等,CARD-等,1
+1093,CARD,等 离 子,CARD-等 离 子,2
+1094,CARD,等 离 子 球,CARD-等 离 子 球,1
+1095,CARD,筑 剑,CARD-筑 剑,1
+1096,CARD,筑 墙,CARD-筑 墙,1
+1097,CARD,策 划,CARD-策 划,1
+1098,CARD,策 略,CARD-策 略,1
+1099,CARD,箭 头,CARD-箭 头,1
+1100,CARD,箭雨,CARD-箭雨,1
+1101,CARD,类星体,CARD-类星体,1
+1102,CARD,粒 子 加 速 炮,CARD-粒 子 加 速 炮,1
+1103,CARD,粒子墙,CARD-粒子墙,11
+1104,CARD,粘 滞,CARD-粘 滞,1
+1105,CARD,粘 痰,CARD-粘 痰,1
+1106,CARD,粘 稠,CARD-粘 稠,1
+1107,CARD,精 准 打 击,CARD-精 准 打 击,2
+1108,CARD,精 细,CARD-精 细,1
+1109,CARD,精 酿,CARD-精 酿,1
+1110,CARD,精准,CARD-精准,54
+1111,CARD,精准剪刀,CARD-精准剪刀,1
+1112,CARD,精密瞄准,CARD-精密瞄准,10
+1113,CARD,精确切击,CARD-精确切击,1
+1114,CARD,紧 握,CARD-紧 握,2
+1115,CARD,紧 握 形 态,CARD-紧 握 形 态,1
+1116,CARD,紧 握 致 死,CARD-紧 握 致 死,1
+1117,CARD,紧追不放,CARD-紧追不放,1
+1118,CARD,繁 殖,CARD-繁 殖,1
+1119,CARD,纠缠,CARD-纠缠,6
+1120,CARD,红,CARD-红,1
+1121,CARD,红 色,CARD-红 色,1
+1122,CARD,纪,CARD-纪,1
+1123,CARD,纯,CARD-纯,1
+1124,CARD,纱,CARD-纱,1
+1125,CARD,细 碎,CARD-细 碎,1
+1126,CARD,终结技,CARD-终结技,4
+1127,CARD,绘 卷,CARD-绘 卷,1
+1128,CARD,绯红披风,CARD-绯红披风,2
+1129,CARD,绽 放 印 记,CARD-绽 放 印 记,1
+1130,CARD,缓 兵,CARD-缓 兵,1
+1131,CARD,缓 存,CARD-缓 存,1
+1132,CARD,缓 速,CARD-缓 速,1
+1133,CARD,缓冲,CARD-缓冲,23
+1134,CARD,编译冲击,CARD-编译冲击,6
+1135,CARD,缘 之 空,CARD-缘 之 空,1
+1136,CARD,缩放仪,CARD-缩放仪,1
+1137,CARD,缴 械,CARD-缴 械,2
+1138,CARD,缺,CARD-缺,2
+1139,CARD,罗,CARD-罗,1
+1140,CARD,罚,CARD-罚,3
+1141,CARD,羁,CARD-羁,1
+1142,CARD,羁 绊,CARD-羁 绊,1
+1143,CARD,美,CARD-美,1
+1144,CARD,美 容 觉,CARD-美 容 觉,1
+1145,CARD,美 术,CARD-美 术,1
+1146,CARD,羞耻,CARD-羞耻,2
+1147,CARD,群 体 打 击,CARD-群 体 打 击,1
+1148,CARD,群 蛆 形 态,CARD-群 蛆 形 态,1
+1149,CARD,群蛇形态,CARD-群蛇形态,13
+1150,CARD,群起攻之,CARD-群起攻之,2
+1151,CARD,羽化,CARD-羽化,5
+1152,CARD,翻越撑击,CARD-翻越撑击,5
+1153,CARD,翼 卫,CARD-翼 卫,2
+1154,CARD,耀,CARD-耀,1
+1155,CARD,者,CARD-者,5
+1156,CARD,耸肩无视,CARD-耸肩无视,5
+1157,CARD,聚变,CARD-聚变,3
+1158,CARD,肉盾,CARD-肉盾,5
+1159,CARD,肌 肉 突 破,CARD-肌 肉 突 破,1
+1160,CARD,肘 击,CARD-肘 击,1
+1161,CARD,肛 塞,CARD-肛 塞,1
+1162,CARD,肩,CARD-肩,1
+1163,CARD,肮脏地毯,CARD-肮脏地毯,1
+1164,CARD,肾上腺素,CARD-肾上腺素,22
+1165,CARD,肿 瘤,CARD-肿 瘤,2
+1166,CARD,胀,CARD-胀,10
+1167,CARD,背 叛,CARD-背 叛,1
+1168,CARD,背刺,CARD-背刺,26
+1169,CARD,胖地精,CARD-胖地精,1
+1170,CARD,胜 利,CARD-胜 利,3
+1171,CARD,胜券在王,CARD-胜券在王,8
+1172,CARD,胧光怪,CARD-胧光怪,2
+1173,CARD,能 反 应 准 备,CARD-能 反 应 准 备,1
+1174,CARD,能量汲取,CARD-能量汲取,1
+1175,CARD,能量涌动,CARD-能量涌动,1
+1176,CARD,脆 弱,CARD-脆 弱,1
+1177,CARD,脉 动,CARD-脉 动,1
+1178,CARD,脱,CARD-脱,2
+1179,CARD,腌制活雾,CARD-腌制活雾,1
+1180,CARD,腐 化 之 心,CARD-腐 化 之 心,3
+1181,CARD,腐 噬 波,CARD-腐 噬 波,1
+1182,CARD,腐 蚀 波 克 隆,CARD-腐 蚀 波 克 隆,1
+1183,CARD,腐化,CARD-腐化,42
+1184,CARD,腐朽,CARD-腐朽,1
+1185,CARD,腐蚀波,CARD-腐蚀波,177
+1186,CARD,腐败,CARD-腐败,2
+1187,CARD,腱 鞘,CARD-腱 鞘,3
+1188,CARD,腾,CARD-腾,2
+1189,CARD,腾 越,CARD-腾 越,1
+1190,CARD,腾 跃,CARD-腾 跃,7
+1191,CARD,膨 胀,CARD-膨 胀,10
+1192,CARD,自 残,CARD-自 残,1
+1193,CARD,自 爆,CARD-自 爆,2
+1194,CARD,自 爆 装,CARD-自 爆 装,1
+1195,CARD,自动化,CARD-自动化,3
+1196,CARD,至,CARD-至,1
+1197,CARD,至 亮 之 炎,CARD-至 亮 之 炎,2
+1198,CARD,至 焰 放,CARD-至 焰 放,1
+1199,CARD,至 爱,CARD-至 爱,1
+1200,CARD,至 高 之 炎,CARD-至 高 之 炎,2
+1201,CARD,至亮之焰,CARD-至亮之焰,24
+1202,CARD,致,CARD-致,1
+1203,CARD,致死性,CARD-致死性,5
+1204,CARD,舞,CARD-舞,1
+1205,CARD,舟,CARD-舟,1
+1206,CARD,航,CARD-航,1
+1207,CARD,艰 难 求 生,CARD-艰 难 求 生,1
+1208,CARD,艰难的对局,CARD-艰难的对局,11
+1209,CARD,色,CARD-色,6
+1210,CARD,色 警 戒,CARD-色 警 戒,1
+1211,CARD,艺,CARD-艺,2
+1212,CARD,节日拉炮,CARD-节日拉炮,2
+1213,CARD,芒果,CARD-芒果,2
+1214,CARD,花,CARD-花,1
+1215,CARD,苦无,CARD-苦无,1
+1216,CARD,苦难,CARD-苦难,9
+1217,CARD,英 勇 打 击,CARD-英 勇 打 击,1
+1218,CARD,茶艺大师,CARD-茶艺大师,3
+1219,CARD,荣,CARD-荣,1
+1220,CARD,获,CARD-获,1
+1221,CARD,萎 缩,CARD-萎 缩,1
+1222,CARD,萎靡,CARD-萎靡,2
+1223,CARD,葬送,CARD-葬送,5
+1224,CARD,蒸 汽 喷 发,CARD-蒸 汽 喷 发,1
+1225,CARD,蓝,CARD-蓝,2
+1226,CARD,蔓,CARD-蔓,1
+1227,CARD,蕾 忍,CARD-蕾 忍,2
+1228,CARD,薪火之源,CARD-薪火之源,1
+1229,CARD,藏,CARD-藏,3
+1230,CARD,藏宝图,CARD-藏宝图,35
+1231,CARD,虚 无 之 触,CARD-虚 无 之 触,1
+1232,CARD,虚 无 致 死,CARD-虚 无 致 死,1
+1233,CARD,虚 无 雕 刻,CARD-虚 无 雕 刻,1
+1234,CARD,虚弱药水,CARD-虚弱药水,1
+1235,CARD,虚空,CARD-虚空,359
+1236,CARD,虚空形态,CARD-虚空形态,33
+1237,CARD,蛇 化,CARD-蛇 化,1
+1238,CARD,蛇 咬 形 态,CARD-蛇 咬 形 态,1
+1239,CARD,蛇 咬 打 击,CARD-蛇 咬 打 击,1
+1240,CARD,蛇 咬 武 神,CARD-蛇 咬 武 神,1
+1241,CARD,蛇 咬 飞 镖,CARD-蛇 咬 飞 镖,1
+1242,CARD,蛇 惊,CARD-蛇 惊,1
+1243,CARD,蛇咬,CARD-蛇咬,91
+1244,CARD,蛊,CARD-蛊,3
+1245,CARD,蛊 仗,CARD-蛊 仗,1
+1246,CARD,蛊 瘴 急 弃 人,CARD-蛊 瘴 急 弃 人,1
+1247,CARD,蛊 瘴 技,CARD-蛊 瘴 技,9
+1248,CARD,蜃景,CARD-蜃景,1
+1249,CARD,融,CARD-融,1
+1250,CARD,融 合 之,CARD-融 合 之,1
+1251,CARD,融 合 技,CARD-融 合 技,1
+1252,CARD,螺 旋 飞 天,CARD-螺 旋 飞 天,1
+1253,CARD,螺旋漩涡,CARD-螺旋漩涡,1
+1254,CARD,螺旋钻击,CARD-螺旋钻击,3
+1255,CARD,血 光 之 灾,CARD-血 光 之 灾,1
+1256,CARD,血墙,CARD-血墙,7
+1257,CARD,血染玫瑰,CARD-血染玫瑰,1
+1258,CARD,血肉戏法,CARD-血肉戏法,4
+1259,CARD,衰朽,CARD-衰朽,2
+1260,CARD,袖里乾坤,CARD-袖里乾坤,6
+1261,CARD,被遗忘的仪式,CARD-被遗忘的仪式,8
+1262,CARD,袭 击,CARD-袭 击,1
+1263,CARD,裂 变,CARD-裂 变,1
+1264,CARD,装 配,CARD-装 配,1
+1265,CARD,见,CARD-见,3
+1266,CARD,观 察,CARD-观 察,1
+1267,CARD,规,CARD-规,3
+1268,CARD,规 训,CARD-规 训,1
+1269,CARD,觉 醒,CARD-觉 醒,1
+1270,CARD,解 压,CARD-解 压,1
+1271,CARD,解 毒,CARD-解 毒,1
+1272,CARD,触 手,CARD-触 手,1
+1273,CARD,触不可及,CARD-触不可及,67
+1274,CARD,触媒,CARD-触媒,19
+1275,CARD,警,CARD-警,1
+1276,CARD,警 惕,CARD-警 惕,2
+1277,CARD,计 划 计 划,CARD-计 划 计 划,1
+1278,CARD,计 数,CARD-计 数,1
+1279,CARD,计划妥当,CARD-计划妥当,9
+1280,CARD,计策,CARD-计策,3
+1281,CARD,计算下注,CARD-计算下注,6
+1282,CARD,认 知 认,CARD-认 知 认,2
+1283,CARD,议 迷 宫,CARD-议 迷 宫,1
+1284,CARD,讯,CARD-讯,1
+1285,CARD,许愿,CARD-许愿,17
+1286,CARD,评,CARD-评,1
+1287,CARD,识,CARD-识,2
+1288,CARD,诉,CARD-诉,1
+1289,CARD,诚,CARD-诚,1
+1290,CARD,话,CARD-话,1
+1291,CARD,误 会,CARD-误 会,1
+1292,CARD,说,CARD-说,1
+1293,CARD,谋 划 追 踪,CARD-谋 划 追 踪,1
+1294,CARD,谋划专家,CARD-谋划专家,11
+1295,CARD,谋杀,CARD-谋杀,7
+1296,CARD,谴,CARD-谴,1
+1297,CARD,象,CARD-象,1
+1298,CARD,贞,CARD-贞,1
+1299,CARD,贡 献,CARD-贡 献,1
+1300,CARD,贤 者 时 间,CARD-贤 者 时 间,1
+1301,CARD,贪婪,CARD-贪婪,7
+1302,CARD,贷 款,CARD-贷 款,1
+1303,CARD,赎 罪,CARD-赎 罪,1
+1304,CARD,赐,CARD-赐,1
+1305,CARD,赠,CARD-赠,1
+1306,CARD,赢一局游戏的概率,CARD-赢一局游戏的概率,4
+1307,CARD,赴,CARD-赴,1
+1308,CARD,起 死 回 生,CARD-起 死 回 生,1
+1309,CARD,超临界态,CARD-超临界态,2
+1310,CARD,超能光束,CARD-超能光束,3
+1311,CARD,超频,CARD-超频,9
+1312,CARD,足,CARD-足,1
+1313,CARD,跃跃欲试,CARD-跃跃欲试,190
+1314,CARD,跟踪,CARD-跟踪,7
+1315,CARD,跟进,CARD-跟进,10
+1316,CARD,跨,CARD-跨,3
+1317,CARD,路,CARD-路,2
+1318,CARD,践 踏,CARD-践 踏,1
+1319,CARD,踢,CARD-踢,1
+1320,CARD,身,CARD-身,1
+1321,CARD,輓 歌,CARD-輓 歌,1
+1322,CARD,輝 光,CARD-輝 光,1
+1323,CARD,转,CARD-转,2
+1324,CARD,轰击,CARD-轰击,2
+1325,CARD,轻 松,CARD-轻 松,1
+1326,CARD,辉 光 序 列,CARD-辉 光 序 列,2
+1327,CARD,辉 光 延 迟,CARD-辉 光 延 迟,1
+1328,CARD,辉 光 星 位,CARD-辉 光 星 位,2
+1329,CARD,辉 光 星 位 序 列,CARD-辉 光 星 位 序 列,2
+1330,CARD,辉 光 星 列,CARD-辉 光 星 列,1
+1331,CARD,辉 光 星 序,CARD-辉 光 星 序,1
+1332,CARD,辉 星,CARD-辉 星,1
+1333,CARD,辉 眼,CARD-辉 眼,2
+1334,CARD,辉光,CARD-辉光,268
+1335,CARD,辐射,CARD-辐射,10
+1336,CARD,辟 谷,CARD-辟 谷,1
+1337,CARD,辟 谷 形 态,CARD-辟 谷 形 态,1
+1338,CARD,迅 速 自 杀,CARD-迅 速 自 杀,1
+1339,CARD,迅捷药水,CARD-迅捷药水,2
+1340,CARD,迅速,CARD-迅速,11
+1341,CARD,还,CARD-还,1
+1342,CARD,还 我,CARD-还 我,1
+1343,CARD,进阶之灾,CARD-进阶之灾,32
+1344,CARD,违 逆 辉 光,CARD-违 逆 辉 光,1
+1345,CARD,违逆,CARD-违逆,86
+1346,CARD,连 击,CARD-连 击,1
+1347,CARD,连环拳,CARD-连环拳,2
+1348,CARD,迫 击 炮,CARD-迫 击 炮,1
+1349,CARD,迫降,CARD-迫降,9
+1350,CARD,迭 代 平 衡,CARD-迭 代 平 衡,1
+1351,CARD,迭代,CARD-迭代,20
+1352,CARD,迷雾,CARD-迷雾,7
+1353,CARD,追 击,CARD-追 击,1
+1354,CARD,追 猎,CARD-追 猎,1
+1355,CARD,追踪之刃,CARD-追踪之刃,7
+1356,CARD,退 款,CARD-退 款,1
+1357,CARD,逃脱计划,CARD-逃脱计划,4
+1358,CARD,选 之 子,CARD-选 之 子,1
+1359,CARD,透 视,CARD-透 视,1
+1360,CARD,逐 剑,CARD-逐 剑,1
+1361,CARD,逝,CARD-逝,1
+1362,CARD,速行者,CARD-速行者,26
+1363,CARD,造,CARD-造,5
+1364,CARD,遁,CARD-遁,1
+1365,CARD,遁 地,CARD-遁 地,1
+1366,CARD,道,CARD-道,2
+1367,CARD,道 心,CARD-道 心,1
+1368,CARD,遗 忘 之 幕,CARD-遗 忘 之 幕,1
+1369,CARD,遗忘之魂,CARD-遗忘之魂,8
+1370,CARD,避 孕,CARD-避 孕,1
+1371,CARD,避 难 所,CARD-避 难 所,2
+1372,CARD,避 风 所,CARD-避 风 所,1
+1373,CARD,邪眼,CARD-邪眼,1
+1374,CARD,部 署,CARD-部 署,2
+1375,CARD,醒,CARD-醒,1
+1376,CARD,重 压 榨 取,CARD-重 压 榨 取,1
+1377,CARD,重 放 声 东 击,CARD-重 放 声 东 击,1
+1378,CARD,重 整,CARD-重 整,1
+1379,CARD,重 构 出 击,CARD-重 构 出 击,1
+1380,CARD,重 生,CARD-重 生,1
+1381,CARD,重 铸,CARD-重 铸,1
+1382,CARD,重压,CARD-重压,2
+1383,CARD,重启,CARD-重启,3
+1384,CARD,重振精神,CARD-重振精神,2
+1385,CARD,重构,CARD-重构,31
+1386,CARD,重锤,CARD-重锤,15
+1387,CARD,量 子 纠 缠,CARD-量 子 纠 缠,1
+1388,CARD,量 子 通 信,CARD-量 子 通 信,1
+1389,CARD,金 色 打 击,CARD-金 色 打 击,1
+1390,CARD,金斧,CARD-金斧,2
+1391,CARD,鉴,CARD-鉴,2
+1392,CARD,鑄 劍,CARD-鑄 劍,1
+1393,CARD,钉 刺 机,CARD-钉 刺 机,1
+1394,CARD,钝 刀,CARD-钝 刀,1
+1395,CARD,钟,CARD-钟,2
+1396,CARD,钢笔尖,CARD-钢笔尖,2
+1397,CARD,钢铁风暴,CARD-钢铁风暴,3
+1398,CARD,钩 丝,CARD-钩 丝,1
+1399,CARD,铁 之 眼,CARD-铁 之 眼,1
+1400,CARD,铁 血,CARD-铁 血,1
+1401,CARD,铁斩波,CARD-铁斩波,17
+1402,CARD,铁棒,CARD-铁棒,6
+1403,CARD,铁甲战士,CARD-铁甲战士,5
+1404,CARD,铠,CARD-铠,9
+1405,CARD,铭记死亡,CARD-铭记死亡,5
+1406,CARD,铸 剑 大 伤 口,CARD-铸 剑 大 伤 口,1
+1407,CARD,铸 币,CARD-铸 币,2
+1408,CARD,铸 星,CARD-铸 星,1
+1409,CARD,铸 造,CARD-铸 造,8
+1410,CARD,铸剑者,CARD-铸剑者,375
+1411,CARD,铸墙,CARD-铸墙,7
+1412,CARD,锁镰,CARD-锁镰,1
+1413,CARD,错,CARD-错,1
+1414,CARD,锤子时间,CARD-锤子时间,5
+1415,CARD,锻 刀,CARD-锻 刀,2
+1416,CARD,锻 造,CARD-锻 造,2
+1417,CARD,镇 魔,CARD-镇 魔,1
+1418,CARD,镰 刀,CARD-镰 刀,1
+1419,CARD,閃,CARD-閃,1
+1420,CARD,门扉缔造者,CARD-门扉缔造者,1
+1421,CARD,闪,CARD-闪,3
+1422,CARD,闪 退,CARD-闪 退,2
+1423,CARD,闪 闪,CARD-闪 闪,2
+1424,CARD,闪亮登场,CARD-闪亮登场,2
+1425,CARD,闪电霹雳,CARD-闪电霹雳,1
+1426,CARD,闪躲翻滚,CARD-闪躲翻滚,2
+1427,CARD,间,CARD-间,19
+1428,CARD,阔 刀,CARD-阔 刀,1
+1429,CARD,阱,CARD-阱,2
+1430,CARD,防 守,CARD-防 守,1
+1431,CARD,防御,CARD-防御,498
+1432,CARD,阶,CARD-阶,1
+1433,CARD,附 剑,CARD-附 剑,1
+1434,CARD,际,CARD-际,1
+1435,CARD,降灵,CARD-降灵,11
+1436,CARD,除 菌,CARD-除 菌,3
+1437,CARD,陨石打击,CARD-陨石打击,2
+1438,CARD,陷 阵 之 志,CARD-陷 阵 之 志,1
+1439,CARD,隐 忍,CARD-隐 忍,1
+1440,CARD,隐 身,CARD-隐 身,1
+1441,CARD,隐秘匕首,CARD-隐秘匕首,1
+1442,CARD,隐秘藏品,CARD-隐秘藏品,13
+1443,CARD,隔 离,CARD-隔 离,1
+1444,CARD,障,CARD-障,1
+1445,CARD,集 贸,CARD-集 贸,2
+1446,CARD,集中打击,CARD-集中打击,3
+1447,CARD,集结,CARD-集结,2
+1448,CARD,雇 仗,CARD-雇 仗,1
+1449,CARD,雕琢打击,CARD-雕琢打击,4
+1450,CARD,零,CARD-零,1
+1451,CARD,雷 电,CARD-雷 电,2
+1452,CARD,雷 电 相 生,CARD-雷 电 相 生,1
+1453,CARD,雷 霆 大 盾,CARD-雷 霆 大 盾,1
+1454,CARD,雷 震 子,CARD-雷 震 子,1
+1455,CARD,雷暴,CARD-雷暴,5
+1456,CARD,雷霆,CARD-雷霆,53
+1457,CARD,震 动,CARD-震 动,3
+1458,CARD,震 动 棒,CARD-震 动 棒,1
+1459,CARD,震荡波,CARD-震荡波,14
+1460,CARD,霉运,CARD-霉运,6
+1461,CARD,霸权,CARD-霸权,2
+1462,CARD,静,CARD-静,2
+1463,CARD,静默猎手,CARD-静默猎手,10
+1464,CARD,面 体,CARD-面 体,1
+1465,CARD,鞭打,CARD-鞭打,2
+1466,CARD,顾,CARD-顾,1
+1467,CARD,颂,CARD-颂,1
+1468,CARD,预 借 和,CARD-预 借 和,1
+1469,CARD,预 支 时 间,CARD-预 支 时 间,1
+1470,CARD,预 知 未,CARD-预 知 未,1
+1471,CARD,预 见 时 间,CARD-预 见 时 间,1
+1472,CARD,预 谋,CARD-预 谋,1
+1473,CARD,预借时间,CARD-预借时间,358
+1474,CARD,预判,CARD-预判,127
+1475,CARD,预备打击,CARD-预备打击,5
+1476,CARD,预知之滴,CARD-预知之滴,1
+1477,CARD,预言,CARD-预言,2
+1478,CARD,领会,CARD-领会,6
+1479,CARD,领域,CARD-领域,4
+1480,CARD,风 歌,CARD-风 歌,1
+1481,CARD,风 火 轮,CARD-风 火 轮,1
+1482,CARD,风 灵 月 影,CARD-风 灵 月 影,1
+1483,CARD,风箱,CARD-风箱,3
+1484,CARD,飙,CARD-飙,1
+1485,CARD,飞 刀,CARD-飞 刀,11
+1486,CARD,飞 剑,CARD-飞 剑,1
+1487,CARD,飞 升,CARD-飞 升,1
+1488,CARD,飞 斧,CARD-飞 斧,1
+1489,CARD,飞 舞,CARD-飞 舞,1
+1490,CARD,飞 身 踢,CARD-飞 身 踢,1
+1491,CARD,飞剑回旋镖,CARD-飞剑回旋镖,1
+1492,CARD,飞溅,CARD-飞溅,1
+1493,CARD,飞跃,CARD-飞跃,9
+1494,CARD,食,CARD-食,2
+1495,CARD,饥 渴 形 态,CARD-饥 渴 形 态,1
+1496,CARD,饥 饿,CARD-饥 饿,1
+1497,CARD,饪,CARD-饪,1
+1498,CARD,饱 藏,CARD-饱 藏,1
+1499,CARD,饿 意,CARD-饿 意,1
+1500,CARD,馏,CARD-馏,1
+1501,CARD,首,CARD-首,3
+1502,CARD,首 领,CARD-首 领,1
+1503,CARD,驭 血 术,CARD-驭 血 术,1
+1504,CARD,驱,CARD-驱,1
+1505,CARD,驱 赶,CARD-驱 赶,1
+1506,CARD,骚动,CARD-骚动,2
+1507,CARD,骨 仗,CARD-骨 仗,4
+1508,CARD,骨 掌,CARD-骨 掌,2
+1509,CARD,骨 杖,CARD-骨 杖,12
+1510,CARD,骨 杖 祭 祈 人,CARD-骨 杖 祭 祈 人,1
+1511,CARD,骨 法,CARD-骨 法,2
+1512,CARD,骷,CARD-骷,5
+1513,CARD,骸骨军团,CARD-骸骨军团,1
+1514,CARD,高,CARD-高,1
+1515,CARD,高 塔 之 心,CARD-高 塔 之 心,1
+1516,CARD,高速脱离,CARD-高速脱离,1
+1517,CARD,鬼火,CARD-鬼火,9
+1518,CARD,鬼祟,CARD-鬼祟,1
+1519,CARD,鸣 潮,CARD-鸣 潮,1
+1520,CARD,黄,CARD-黄,1
+1521,CARD,黏液,CARD-黏液,36
+1522,CARD,黏糊,CARD-黏糊,2
+1523,CARD,黑 化,CARD-黑 化,3
+1524,CARD,黑 夜,CARD-黑 夜,2
+1525,CARD,黑 夜 君 临,CARD-黑 夜 君 临,2
+1526,CARD,黑 拥 x 药,CARD-黑 拥 x 药,1
+1527,CARD,黑 收,CARD-黑 收,1
+1528,CARD,黑 暗 球,CARD-黑 暗 球,1
+1529,CARD,黑 球,CARD-黑 球,1
+1530,CARD,黑 眼,CARD-黑 眼,2
+1531,CARD,黑 雾,CARD-黑 雾,1
+1532,CARD,黑暗之拥,CARD-黑暗之拥,72
+1533,CARD,黑洞,CARD-黑洞,8
+1534,CARD,默,CARD-默,1
+1535,CARD,鼓 胀,CARD-鼓 胀,2
+1536,CARD,鼓 胀 祭 弃 人,CARD-鼓 胀 祭 弃 人,1
+1537,CARD,鼓 辉,CARD-鼓 辉,1
+1538,CARD,鼙 鼓,CARD-鼙 鼓,1
+1539,CHARACTER,##design,CHARACTER-##design,1
+1540,CHARACTER,##ers,CHARACTER-##ers,1
+1541,CHARACTER,##monster,CHARACTER-##monster,1
+1542,CHARACTER,##r,CHARACTER-##r,1
+1543,CHARACTER,##モ,CHARACTER-##モ,1
+1544,CHARACTER,design,CHARACTER-design,1
+1545,CHARACTER,ji 煲,CHARACTER-ji 煲,1
+1546,CHARACTER,书 哥,CHARACTER-书 哥,1
+1547,CHARACTER,乳,CHARACTER-乳,1
+1548,CHARACTER,亡 契,CHARACTER-亡 契,1
+1549,CHARACTER,亡 宝,CHARACTER-亡 宝,1
+1550,CHARACTER,亡 灵 宝 可,CHARACTER-亡 灵 宝 可,1
+1551,CHARACTER,亡 灵 术 士,CHARACTER-亡 灵 术 士,1
+1552,CHARACTER,亡灵契约师,CHARACTER-亡灵契约师,1292
+1553,CHARACTER,人 机 设 计 师,CHARACTER-人 机 设 计 师,1
+1554,CHARACTER,佩 奴,CHARACTER-佩 奴,1
+1555,CHARACTER,傀 儡 师,CHARACTER-傀 儡 师,1
+1556,CHARACTER,储 军,CHARACTER-储 军,1
+1557,CHARACTER,储 堡,CHARACTER-储 堡,1
+1558,CHARACTER,储 宝,CHARACTER-储 宝,3
+1559,CHARACTER,储 爹,CHARACTER-储 爹,1
+1560,CHARACTER,储君,CHARACTER-储君,1289
+1561,CHARACTER,充电,CHARACTER-充电,1
+1562,CHARACTER,兵,CHARACTER-兵,1
+1563,CHARACTER,军 宝,CHARACTER-军 宝,1
+1564,CHARACTER,冰寒,CHARACTER-冰寒,1
+1565,CHARACTER,刀 哥,CHARACTER-刀 哥,1
+1566,CHARACTER,划,CHARACTER-划,5
+1567,CHARACTER,判 官,CHARACTER-判 官,1
+1568,CHARACTER,剑 君,CHARACTER-剑 君,1
+1569,CHARACTER,剑 士,CHARACTER-剑 士,2
+1570,CHARACTER,剑圣,CHARACTER-剑圣,1
+1571,CHARACTER,华彩,CHARACTER-华彩,1
+1572,CHARACTER,占 卜 师,CHARACTER-占 卜 师,1
+1573,CHARACTER,卷 头,CHARACTER-卷 头,1
+1574,CHARACTER,司,CHARACTER-司,1
+1575,CHARACTER,后,CHARACTER-后,1
+1576,CHARACTER,君王之剑,CHARACTER-君王之剑,1
+1577,CHARACTER,启 人,CHARACTER-启 人,1
+1578,CHARACTER,坦克斯,CHARACTER-坦克斯,1
+1579,CHARACTER,堡 垒 战 士,CHARACTER-堡 垒 战 士,1
+1580,CHARACTER,大奖,CHARACTER-大奖,3
+1581,CHARACTER,契,CHARACTER-契,7
+1582,CHARACTER,契 人,CHARACTER-契 人,4
+1583,CHARACTER,女 巫,CHARACTER-女 巫,1
+1584,CHARACTER,女妖之嚎,CHARACTER-女妖之嚎,3
+1585,CHARACTER,女王,CHARACTER-女王,1
+1586,CHARACTER,妙计,CHARACTER-妙计,3
+1587,CHARACTER,始 人,CHARACTER-始 人,1
+1588,CHARACTER,孵 化,CHARACTER-孵 化,1
+1589,CHARACTER,守墓人,CHARACTER-守墓人,6
+1590,CHARACTER,官,CHARACTER-官,2
+1591,CHARACTER,宝 藏 哥,CHARACTER-宝 藏 哥,1
+1592,CHARACTER,审判,CHARACTER-审判,3
+1593,CHARACTER,家,CHARACTER-家,2
+1594,CHARACTER,寂 器 人,CHARACTER-寂 器 人,1
+1595,CHARACTER,寂 靜 獵 手,CHARACTER-寂 靜 獵 手,1
+1596,CHARACTER,射 手,CHARACTER-射 手,1
+1597,CHARACTER,小刀,CHARACTER-小刀,3
+1598,CHARACTER,尸,CHARACTER-尸,1
+1599,CHARACTER,工 程 师,CHARACTER-工 程 师,1
+1600,CHARACTER,巨镰,CHARACTER-巨镰,1
+1601,CHARACTER,布,CHARACTER-布,1
+1602,CHARACTER,师,CHARACTER-师,12
+1603,CHARACTER,帝,CHARACTER-帝,1
+1604,CHARACTER,废 物,CHARACTER-废 物,1
+1605,CHARACTER,建 筑 家,CHARACTER-建 筑 家,1
+1606,CHARACTER,建筑师,CHARACTER-建筑师,2554
+1607,CHARACTER,忌 器 人,CHARACTER-忌 器 人,1
+1608,CHARACTER,怪 物,CHARACTER-怪 物,1
+1609,CHARACTER,怪 猎,CHARACTER-怪 猎,1
+1610,CHARACTER,恐惧,CHARACTER-恐惧,1
+1611,CHARACTER,戍,CHARACTER-戍,1
+1612,CHARACTER,战 宝,CHARACTER-战 宝,2
+1613,CHARACTER,战 猎,CHARACTER-战 猎,6
+1614,CHARACTER,战 猎 机,CHARACTER-战 猎 机,2
+1615,CHARACTER,战 逝 哥,CHARACTER-战 逝 哥,1
+1616,CHARACTER,摆,CHARACTER-摆,1
+1617,CHARACTER,收 藏 家,CHARACTER-收 藏 家,1
+1618,CHARACTER,故 障,CHARACTER-故 障,3
+1619,CHARACTER,故障机器人,CHARACTER-故障机器人,2650
+1620,CHARACTER,数 据 设 计 师,CHARACTER-数 据 设 计 师,1
+1621,CHARACTER,星 君,CHARACTER-星 君,1
+1622,CHARACTER,机 宝,CHARACTER-机 宝,1
+1623,CHARACTER,机 械 师,CHARACTER-机 械 师,3
+1624,CHARACTER,机 械 骑 士,CHARACTER-机 械 骑 士,1
+1625,CHARACTER,机 煲,CHARACTER-机 煲,18
+1626,CHARACTER,杰,CHARACTER-杰,1
+1627,CHARACTER,极 限,CHARACTER-极 限,1
+1628,CHARACTER,析,CHARACTER-析,1
+1629,CHARACTER,棺,CHARACTER-棺,3
+1630,CHARACTER,棺 姐,CHARACTER-棺 姐,1
+1631,CHARACTER,棺 者,CHARACTER-棺 者,3
+1632,CHARACTER,池,CHARACTER-池,1
+1633,CHARACTER,汪 储,CHARACTER-汪 储,1
+1634,CHARACTER,淦,CHARACTER-淦,1
+1635,CHARACTER,添 柴 战 士,CHARACTER-添 柴 战 士,1
+1636,CHARACTER,潜 兵,CHARACTER-潜 兵,1
+1637,CHARACTER,激 器 人,CHARACTER-激 器 人,1
+1638,CHARACTER,灯笼,CHARACTER-灯笼,1
+1639,CHARACTER,灰水,CHARACTER-灰水,4
+1640,CHARACTER,灵 宝,CHARACTER-灵 宝,1
+1641,CHARACTER,灵魂,CHARACTER-灵魂,3
+1642,CHARACTER,烈 宝,CHARACTER-烈 宝,1
+1643,CHARACTER,煎 饼 战 士,CHARACTER-煎 饼 战 士,1
+1644,CHARACTER,煲 煲,CHARACTER-煲 煲,3
+1645,CHARACTER,牧,CHARACTER-牧,1
+1646,CHARACTER,狂怒,CHARACTER-狂怒,3
+1647,CHARACTER,猎 2,CHARACTER-猎 2,1
+1648,CHARACTER,猎 堡,CHARACTER-猎 堡,3
+1649,CHARACTER,猎 孙,CHARACTER-猎 孙,1
+1650,CHARACTER,猎 小,CHARACTER-猎 小,2
+1651,CHARACTER,猎 小 妹,CHARACTER-猎 小 妹,2
+1652,CHARACTER,猎 战,CHARACTER-猎 战,1
+1653,CHARACTER,猎 机,CHARACTER-猎 机,2
+1654,CHARACTER,猎 煲,CHARACTER-猎 煲,8
+1655,CHARACTER,猎 爹,CHARACTER-猎 爹,3
+1656,CHARACTER,猎 猎,CHARACTER-猎 猎,1
+1657,CHARACTER,猎 胡,CHARACTER-猎 胡,1
+1658,CHARACTER,猎 菌,CHARACTER-猎 菌,1
+1659,CHARACTER,猎 虫,CHARACTER-猎 虫,1
+1660,CHARACTER,猎 骨,CHARACTER-猎 骨,2
+1661,CHARACTER,猎 魔,CHARACTER-猎 魔,1
+1662,CHARACTER,猎 鸡,CHARACTER-猎 鸡,1
+1663,CHARACTER,猎杀者,CHARACTER-猎杀者,1
+1664,CHARACTER,猪 君,CHARACTER-猪 君,1
+1665,CHARACTER,猪 哥,CHARACTER-猪 哥,1
+1666,CHARACTER,猫,CHARACTER-猫,1
+1667,CHARACTER,琴,CHARACTER-琴,1
+1668,CHARACTER,甲 战 神,CHARACTER-甲 战 神,1
+1669,CHARACTER,甲 猎 手 侠,CHARACTER-甲 猎 手 侠,1
+1670,CHARACTER,电击机器人,CHARACTER-电击机器人,1
+1671,CHARACTER,电球头,CHARACTER-电球头,1
+1672,CHARACTER,疾 器 人,CHARACTER-疾 器 人,1
+1673,CHARACTER,祭 司,CHARACTER-祭 司,1
+1674,CHARACTER,祭 器,CHARACTER-祭 器,1
+1675,CHARACTER,祭 器 人,CHARACTER-祭 器 人,27
+1676,CHARACTER,祭 宝,CHARACTER-祭 宝,1
+1677,CHARACTER,积 器 人,CHARACTER-积 器 人,1
+1678,CHARACTER,策 划,CHARACTER-策 划,1
+1679,CHARACTER,约,CHARACTER-约,1
+1680,CHARACTER,约 师,CHARACTER-约 师,5
+1681,CHARACTER,组装师,CHARACTER-组装师,3
+1682,CHARACTER,继 器 人,CHARACTER-继 器 人,1
+1683,CHARACTER,美 少 女,CHARACTER-美 少 女,1
+1684,CHARACTER,美 工 师,CHARACTER-美 工 师,1
+1685,CHARACTER,肉 哥,CHARACTER-肉 哥,1
+1686,CHARACTER,肾上腺素,CHARACTER-肾上腺素,1
+1687,CHARACTER,蜂群术士,CHARACTER-蜂群术士,3
+1688,CHARACTER,蜥蜴尾巴,CHARACTER-蜥蜴尾巴,1
+1689,CHARACTER,谋 士,CHARACTER-谋 士,1
+1690,CHARACTER,豹 煲,CHARACTER-豹 煲,1
+1691,CHARACTER,贤,CHARACTER-贤,1
+1692,CHARACTER,赌,CHARACTER-赌,1
+1693,CHARACTER,赤牛,CHARACTER-赤牛,2
+1694,CHARACTER,辉光,CHARACTER-辉光,3
+1695,CHARACTER,运气很好的对局,CHARACTER-运气很好的对局,1
+1696,CHARACTER,送货员,CHARACTER-送货员,1
+1697,CHARACTER,金斧,CHARACTER-金斧,2
+1698,CHARACTER,铁 男,CHARACTER-铁 男,1
+1699,CHARACTER,铁 血,CHARACTER-铁 血,2
+1700,CHARACTER,铁棒,CHARACTER-铁棒,1
+1701,CHARACTER,铁甲战士,CHARACTER-铁甲战士,1304
+1702,CHARACTER,锋 哥,CHARACTER-锋 哥,1
+1703,CHARACTER,门扉缔造者,CHARACTER-门扉缔造者,3
+1704,CHARACTER,障,CHARACTER-障,2
+1705,CHARACTER,障 机,CHARACTER-障 机,1
+1706,CHARACTER,雀 魂,CHARACTER-雀 魂,1
+1707,CHARACTER,霜,CHARACTER-霜,1
+1708,CHARACTER,霸权,CHARACTER-霸权,1
+1709,CHARACTER,静默猎手,CHARACTER-静默猎手,2663
+1710,CHARACTER,风 灵,CHARACTER-风 灵,4
+1711,CHARACTER,骨 女,CHARACTER-骨 女,2
+1712,CHARACTER,骨 姐,CHARACTER-骨 姐,8
+1713,CHARACTER,骨 小,CHARACTER-骨 小,5
+1714,CHARACTER,骨 手,CHARACTER-骨 手,8
+1715,CHARACTER,骨 掌,CHARACTER-骨 掌,37
+1716,CHARACTER,骨 杖,CHARACTER-骨 杖,1
+1717,CHARACTER,骨 灵,CHARACTER-骨 灵,1
+1718,CHARACTER,骨 王,CHARACTER-骨 王,1
+1719,CHARACTER,骨 辉,CHARACTER-骨 辉,1
+1720,CHARACTER,骨 骨,CHARACTER-骨 骨,2
+1721,CHARACTER,骷,CHARACTER-骷,11
+1722,CHARACTER,骷 髅 人,CHARACTER-骷 髅 人,2
+1723,CHARACTER,骷 髅 哥,CHARACTER-骷 髅 哥,1
+1724,CHARACTER,骷 髅 契 约 师,CHARACTER-骷 髅 契 约 师,1
+1725,CHARACTER,鸡 哥,CHARACTER-鸡 哥,4
+1726,CHARACTER,鸡 堡,CHARACTER-鸡 堡,6
+1727,CHARACTER,鸡 宝,CHARACTER-鸡 宝,1
+1728,CHARACTER,鸡 鸡,CHARACTER-鸡 鸡,2
+1729,CHARACTER,黑 皮 猎 手,CHARACTER-黑 皮 猎 手,1
+1730,CHARACTER,黑暗之拥,CHARACTER-黑暗之拥,1
+1731,CHARACTER,鼓 包,CHARACTER-鼓 包,1
+1732,CHARACTER,鼓 包 机 器 人,CHARACTER-鼓 包 机 器 人,1
+1733,CHARACTER,龙,CHARACTER-龙,1
+1734,CHARACTER,🐍,CHARACTER-🐍,1
+1735,ENCHANTMENT,克隆,ENCHANTMENT-克隆,23
+1736,ENCHANTMENT,平,ENCHANTMENT-平,1
+1737,ENCHANTMENT,本能,ENCHANTMENT-本能,45
+1738,ENCHANTMENT,注能,ENCHANTMENT-注能,105
+1739,ENCHANTMENT,活力,ENCHANTMENT-活力,1
+1740,ENCHANTMENT,稳定,ENCHANTMENT-稳定,294
+1741,EVENT,##eep,EVENT-##eep,1
+1742,EVENT,##ez,EVENT-##ez,1
+1743,EVENT,##l,EVENT-##l,1
+1744,EVENT,##men,EVENT-##men,1
+1745,EVENT,##mon,EVENT-##mon,2
+1746,EVENT,##no,EVENT-##no,1
+1747,EVENT,##q,EVENT-##q,7
+1748,EVENT,##♥,EVENT-##♥,8
+1749,EVENT,##♥♥♥,EVENT-##♥♥♥,1
+1750,EVENT,##👍,EVENT-##👍,2
+1751,EVENT,##👍👍,EVENT-##👍👍,1
+1752,EVENT,STS2,EVENT-STS2,4
+1753,EVENT,a 八 分 钱,EVENT-a 八 分 钱,1
+1754,EVENT,fk,EVENT-fk,1
+1755,EVENT,งᵒ 皿 ᵒ,EVENT-งᵒ 皿 ᵒ,1
+1756,EVENT,™,EVENT-™,1
+1757,EVENT,☀,EVENT-☀,1
+1758,EVENT,♥♥,EVENT-♥♥,1
+1759,EVENT,❀,EVENT-❀,1
+1760,EVENT,❤,EVENT-❤,1
+1761,EVENT,东,EVENT-东,4
+1762,EVENT,东 八 分 钱,EVENT-东 八 分 钱,2
+1763,EVENT,临,EVENT-临,1
+1764,EVENT,佩尔,EVENT-佩尔,1
+1765,EVENT,八,EVENT-八,2
+1766,EVENT,分离,EVENT-分离,1
+1767,EVENT,勾,EVENT-勾,3
+1768,EVENT,司,EVENT-司,1
+1769,EVENT,喵,EVENT-喵,1
+1770,EVENT,噶,EVENT-噶,1
+1771,EVENT,大奖,EVENT-大奖,1
+1772,EVENT,头 铁,EVENT-头 铁,1
+1773,EVENT,宁 姆,EVENT-宁 姆,1
+1774,EVENT,宁 姆 格,EVENT-宁 姆 格,1
+1775,EVENT,安爸坟前（骂人）,EVENT-安爸坟前（骂人）,23
+1776,EVENT,实验体 #C14,EVENT-实验体 #C14,6
+1777,EVENT,尔 隆,EVENT-尔 隆,1
+1778,EVENT,尼,EVENT-尼,1
+1779,EVENT,尼 8 分 钱,EVENT-尼 8 分 钱,1
+1780,EVENT,尼 八 分 钱,EVENT-尼 八 分 钱,1
+1781,EVENT,戈,EVENT-戈,2
+1782,EVENT,扉 8f,EVENT-扉 8f,1
+1783,EVENT,扉 八 分 前,EVENT-扉 八 分 前,1
+1784,EVENT,扉 哥,EVENT-扉 哥,4
+1785,EVENT,扉 坝 分 钱,EVENT-扉 坝 分 钱,1
+1786,EVENT,扉 扉,EVENT-扉 扉,1
+1787,EVENT,扉 神,EVENT-扉 神,5
+1788,EVENT,扉 芭 分 钱,EVENT-扉 芭 分 钱,1
+1789,EVENT,扉 马,EVENT-扉 马,1
+1790,EVENT,拉,EVENT-拉,1
+1791,EVENT,摩,EVENT-摩,1
+1792,EVENT,撒 比,EVENT-撒 比,1
+1793,EVENT,故障机器人,EVENT-故障机器人,1
+1794,EVENT,斯,EVENT-斯,1
+1795,EVENT,普,EVENT-普,1
+1796,EVENT,曼,EVENT-曼,1
+1797,EVENT,格,EVENT-格,2
+1798,EVENT,棺 者,EVENT-棺 者,1
+1799,EVENT,沙 比,EVENT-沙 比,3
+1800,EVENT,沙 贝,EVENT-沙 贝,1
+1801,EVENT,沙堡,EVENT-沙堡,1
+1802,EVENT,浮木,EVENT-浮木,1
+1803,EVENT,涅奥,EVENT-涅奥,71
+1804,EVENT,瓦 达,EVENT-瓦 达,2
+1805,EVENT,瓦库,EVENT-瓦库,329
+1806,EVENT,神化,EVENT-神化,3
+1807,EVENT,福,EVENT-福,1
+1808,EVENT,絵,EVENT-絵,1
+1809,EVENT,纱 福,EVENT-纱 福,1
+1810,EVENT,纳,EVENT-纳,3
+1811,EVENT,线,EVENT-线,1
+1812,EVENT,维,EVENT-维,1
+1813,EVENT,缔 造,EVENT-缔 造,1
+1814,EVENT,罗,EVENT-罗,1
+1815,EVENT,者,EVENT-者,18
+1816,EVENT,诺,EVENT-诺,1
+1817,EVENT,诺 手,EVENT-诺 手,1
+1818,EVENT,达弗,EVENT-达弗,1
+1819,EVENT,造,EVENT-造,3
+1820,EVENT,部 伦,EVENT-部 伦,1
+1821,EVENT,释,EVENT-释,1
+1822,EVENT,钱,EVENT-钱,5
+1823,EVENT,门 8 分 钱,EVENT-门 8 分 钱,3
+1824,EVENT,门 p,EVENT-门 p,1
+1825,EVENT,门 主,EVENT-门 主,1
+1826,EVENT,门 前,EVENT-门 前,1
+1827,EVENT,门 匠,EVENT-门 匠,2
+1828,EVENT,门 匪,EVENT-门 匪,2
+1829,EVENT,门 卫,EVENT-门 卫,1
+1830,EVENT,门 口,EVENT-门 口,1
+1831,EVENT,门 司 马,EVENT-门 司 马,1
+1832,EVENT,门 哥,EVENT-门 哥,15
+1833,EVENT,门 处,EVENT-门 处,1
+1834,EVENT,门 宴,EVENT-门 宴,1
+1835,EVENT,门 将,EVENT-门 将,10
+1836,EVENT,门 帝,EVENT-门 帝,1
+1837,EVENT,门 徒,EVENT-门 徒,2
+1838,EVENT,门 扇,EVENT-门 扇,2
+1839,EVENT,门 扉 mod,EVENT-门 扉 mod,1
+1840,EVENT,门 扉 之 主,EVENT-门 扉 之 主,1
+1841,EVENT,门 扉 王 朝,EVENT-门 扉 王 朝,1
+1842,EVENT,门 斐,EVENT-门 斐,3
+1843,EVENT,门 板,EVENT-门 板,1
+1844,EVENT,门 爷,EVENT-门 爷,1
+1845,EVENT,门 癖,EVENT-门 癖,1
+1846,EVENT,门 绯,EVENT-门 绯,6
+1847,EVENT,门 耋,EVENT-门 耋,1
+1848,EVENT,门 腓,EVENT-门 腓,1
+1849,EVENT,门 菲,EVENT-门 菲,6
+1850,EVENT,门 蜚,EVENT-门 蜚,1
+1851,EVENT,门 酱,EVENT-门 酱,1
+1852,EVENT,门 阀,EVENT-门 阀,2
+1853,EVENT,门 霏,EVENT-门 霏,1
+1854,EVENT,门 非,EVENT-门 非,2
+1855,EVENT,门 顺,EVENT-门 顺,1
+1856,EVENT,门扉缔造者,EVENT-门扉缔造者,12483
+1857,EVENT,霞,EVENT-霞,1
+1858,EVENT,非 八 分 钱,EVENT-非 八 分 钱,2
+1859,EVENT,鞍 八 分 钱,EVENT-鞍 八 分 钱,1
+1860,EVENT,马,EVENT-马,9
+1861,EVENT,鸡 门,EVENT-鸡 门,1
+1862,EVENT,👍,EVENT-👍,1
+1863,EVENT,👍👍👍👍👍,EVENT-👍👍👍👍👍,1
+1864,EVENT,😂😂,EVENT-😂😂,1
+1865,GAME,STS2,GAME-STS2,1694
+1866,GAME,塔 3,GAME-塔 3,31
+1867,MONSTER,不死,MONSTER-不死,3
+1868,MONSTER,丛,MONSTER-丛,1
+1869,MONSTER,主宰,MONSTER-主宰,1
+1870,MONSTER,乌,MONSTER-乌,1
+1871,MONSTER,云,MONSTER-云,1
+1872,MONSTER,亚,MONSTER-亚,1
+1873,MONSTER,亡灵契约师,MONSTER-亡灵契约师,23
+1874,MONSTER,人 魔,MONSTER-人 魔,1
+1875,MONSTER,余像,MONSTER-余像,1
+1876,MONSTER,佩尔,MONSTER-佩尔,8
+1877,MONSTER,偷窃草蜢,MONSTER-偷窃草蜢,1
+1878,MONSTER,储君,MONSTER-储君,2
+1879,MONSTER,充电,MONSTER-充电,1
+1880,MONSTER,冰寒,MONSTER-冰寒,1
+1881,MONSTER,凶恶,MONSTER-凶恶,1
+1882,MONSTER,刺杀,MONSTER-刺杀,1
+1883,MONSTER,剧,MONSTER-剧,1
+1884,MONSTER,劣 人 杀 手,MONSTER-劣 人 杀 手,2
+1885,MONSTER,劫掠,MONSTER-劫掠,1
+1886,MONSTER,华丽收场,MONSTER-华丽收场,1
+1887,MONSTER,华彩,MONSTER-华彩,1
+1888,MONSTER,卷轴箱,MONSTER-卷轴箱,1
+1889,MONSTER,原,MONSTER-原,3
+1890,MONSTER,原 始 人,MONSTER-原 始 人,1
+1891,MONSTER,原始力量,MONSTER-原始力量,1
+1892,MONSTER,史 莱 姆,MONSTER-史 莱 姆,4
+1893,MONSTER,史莱姆狂战士,MONSTER-史莱姆狂战士,4
+1894,MONSTER,司 马 异 蛙,MONSTER-司 马 异 蛙,1
+1895,MONSTER,吊灯,MONSTER-吊灯,1
+1896,MONSTER,吸 虫,MONSTER-吸 虫,1
+1897,MONSTER,咬 人 书,MONSTER-咬 人 书,2
+1898,MONSTER,咬人卷轴,MONSTER-咬人卷轴,2
+1899,MONSTER,啃咬机,MONSTER-啃咬机,9
+1900,MONSTER,器,MONSTER-器,1
+1901,MONSTER,地,MONSTER-地,1
+1902,MONSTER,地道虫,MONSTER-地道虫,6
+1903,MONSTER,堆栈,MONSTER-堆栈,3
+1904,MONSTER,塑,MONSTER-塑,1
+1905,MONSTER,墨 影 巨 灵,MONSTER-墨 影 巨 灵,1
+1906,MONSTER,墨宝,MONSTER-墨宝,43
+1907,MONSTER,墨影,MONSTER-墨影,11
+1908,MONSTER,墨影幻灵,MONSTER-墨影幻灵,11
+1909,MONSTER,外骨骼虫,MONSTER-外骨骼虫,1
+1910,MONSTER,多 人,MONSTER-多 人,8
+1911,MONSTER,多 人 墨 宝,MONSTER-多 人 墨 宝,1
+1912,MONSTER,夜 蝶,MONSTER-夜 蝶,1
+1913,MONSTER,夜魇,MONSTER-夜魇,1
+1914,MONSTER,天 帝 雕 像,MONSTER-天 帝 雕 像,1
+1915,MONSTER,天 蝗 虫,MONSTER-天 蝗 虫,1
+1916,MONSTER,头 雕 像,MONSTER-头 雕 像,1
+1917,MONSTER,头 鳗,MONSTER-头 鳗,1
+1918,MONSTER,头 鹰,MONSTER-头 鹰,1
+1919,MONSTER,契,MONSTER-契,1
+1920,MONSTER,奥斯提,MONSTER-奥斯提,25
+1921,MONSTER,女 王 蜥 蜴 人,MONSTER-女 王 蜥 蜴 人,1
+1922,MONSTER,女 神,MONSTER-女 神,1
+1923,MONSTER,女 鬼,MONSTER-女 鬼,1
+1924,MONSTER,女妖之嚎,MONSTER-女妖之嚎,20
+1925,MONSTER,女王,MONSTER-女王,464
+1926,MONSTER,奴,MONSTER-奴,1
+1927,MONSTER,姆,MONSTER-姆,2
+1928,MONSTER,实,MONSTER-实,1
+1929,MONSTER,实 验 体 蜥 蜴,MONSTER-实 验 体 蜥 蜴,1
+1930,MONSTER,实 验 品,MONSTER-实 验 品,1
+1931,MONSTER,实 验 场,MONSTER-实 验 场,2
+1932,MONSTER,实验体 #C14,MONSTER-实验体 #C14,1138
+1933,MONSTER,家,MONSTER-家,1
+1934,MONSTER,寄,MONSTER-寄,4
+1935,MONSTER,寄 生 兽,MONSTER-寄 生 兽,2
+1936,MONSTER,寄 生 蛙,MONSTER-寄 生 蛙,2
+1937,MONSTER,寄生惧魔,MONSTER-寄生惧魔,1
+1938,MONSTER,小 宝,MONSTER-小 宝,1
+1939,MONSTER,小 红 虫 子,MONSTER-小 红 虫 子,1
+1940,MONSTER,小 黑,MONSTER-小 黑,1
+1941,MONSTER,小刀,MONSTER-小刀,3
+1942,MONSTER,小啃兽,MONSTER-小啃兽,5
+1943,MONSTER,少,MONSTER-少,1
+1944,MONSTER,尖 塔 杀 手,MONSTER-尖 塔 杀 手,1
+1945,MONSTER,山 雀,MONSTER-山 雀,1
+1946,MONSTER,巨 蜥,MONSTER-巨 蜥,1
+1947,MONSTER,巨 龙,MONSTER-巨 龙,1
+1948,MONSTER,巨像,MONSTER-巨像,1
+1949,MONSTER,巴,MONSTER-巴,1
+1950,MONSTER,布,MONSTER-布,3
+1951,MONSTER,布 隆,MONSTER-布 隆,1
+1952,MONSTER,希望灯塔,MONSTER-希望灯塔,2
+1953,MONSTER,幻 影 灵,MONSTER-幻 影 灵,1
+1954,MONSTER,幽 港,MONSTER-幽 港,1
+1955,MONSTER,幽灵船,MONSTER-幽灵船,1
+1956,MONSTER,开心小花,MONSTER-开心小花,1
+1957,MONSTER,异 体,MONSTER-异 体,1
+1958,MONSTER,异 想 体,MONSTER-异 想 体,1
+1959,MONSTER,异蛇头骨,MONSTER-异蛇头骨,3
+1960,MONSTER,异蛙寄生虫,MONSTER-异蛙寄生虫,32
+1961,MONSTER,异螨,MONSTER-异螨,13
+1962,MONSTER,异鸟扑击,MONSTER-异鸟扑击,1
+1963,MONSTER,弹回,MONSTER-弹回,1
+1964,MONSTER,征,MONSTER-征,1
+1965,MONSTER,德 兰,MONSTER-德 兰,1
+1966,MONSTER,怪,MONSTER-怪,1
+1967,MONSTER,战 士 杀 手,MONSTER-战 士 杀 手,2
+1968,MONSTER,房,MONSTER-房,1
+1969,MONSTER,扁 虫,MONSTER-扁 虫,1
+1970,MONSTER,抱团,MONSTER-抱团,1
+1971,MONSTER,拉,MONSTER-拉,2
+1972,MONSTER,拉 盒 子,MONSTER-拉 盒 子,1
+1973,MONSTER,招财异鱼,MONSTER-招财异鱼,2
+1974,MONSTER,提,MONSTER-提,1
+1975,MONSTER,摩,MONSTER-摩,1
+1976,MONSTER,收 藏 家,MONSTER-收 藏 家,1
+1977,MONSTER,放 生 精 灵,MONSTER-放 生 精 灵,1
+1978,MONSTER,放血,MONSTER-放血,1
+1979,MONSTER,斗篷扣,MONSTER-斗篷扣,1
+1980,MONSTER,斯,MONSTER-斯,1
+1981,MONSTER,旅,MONSTER-旅,1
+1982,MONSTER,日,MONSTER-日,2
+1983,MONSTER,日 晷,MONSTER-日 晷,1
+1984,MONSTER,日 活,MONSTER-日 活,1
+1985,MONSTER,日 记 本,MONSTER-日 记 本,1
+1986,MONSTER,旧日雕像,MONSTER-旧日雕像,4
+1987,MONSTER,时,MONSTER-时,1
+1988,MONSTER,明,MONSTER-明,1
+1989,MONSTER,星尘,MONSTER-星尘,1
+1990,MONSTER,春 风 精 灵,MONSTER-春 风 精 灵,1
+1991,MONSTER,机,MONSTER-机,2
+1992,MONSTER,机 器 军 团,MONSTER-机 器 军 团,1
+1993,MONSTER,李家华夫饼,MONSTER-李家华夫饼,1
+1994,MONSTER,柏 皮 蛛,MONSTER-柏 皮 蛛,1
+1995,MONSTER,棋子,MONSTER-棋子,4
+1996,MONSTER,棘刺蟾蜍,MONSTER-棘刺蟾蜍,1
+1997,MONSTER,森 林,MONSTER-森 林,1
+1998,MONSTER,棺 鸡,MONSTER-棺 鸡,1
+1999,MONSTER,欧,MONSTER-欧,1
+2000,MONSTER,欧洛巴斯,MONSTER-欧洛巴斯,2
+2001,MONSTER,死 人,MONSTER-死 人,1
+2002,MONSTER,死 灵,MONSTER-死 灵,1
+2003,MONSTER,残影,MONSTER-残影,1
+2004,MONSTER,残杀千足虫,MONSTER-残杀千足虫,75
+2005,MONSTER,毛 绒,MONSTER-毛 绒,1
+2006,MONSTER,毛绒伏地虫,MONSTER-毛绒伏地虫,2
+2007,MONSTER,沙堡,MONSTER-沙堡,1
+2008,MONSTER,没抽到好牌,MONSTER-没抽到好牌,2
+2009,MONSTER,注能,MONSTER-注能,5
+2010,MONSTER,活 体 喷 泉,MONSTER-活 体 喷 泉,1
+2011,MONSTER,活 体 蜂 房,MONSTER-活 体 蜂 房,1
+2012,MONSTER,活 化 石,MONSTER-活 化 石,1
+2013,MONSTER,活 爹,MONSTER-活 爹,2
+2014,MONSTER,活 物,MONSTER-活 物,1
+2015,MONSTER,活 雾 幽 灵,MONSTER-活 雾 幽 灵,1
+2016,MONSTER,活 雾 石 头,MONSTER-活 雾 石 头,1
+2017,MONSTER,活 雾 蜂 男,MONSTER-活 雾 蜂 男,1
+2018,MONSTER,活体盾,MONSTER-活体盾,2
+2019,MONSTER,活力,MONSTER-活力,7
+2020,MONSTER,活雾,MONSTER-活雾,131
+2021,MONSTER,海,MONSTER-海,8
+2022,MONSTER,海 豹,MONSTER-海 豹,1
+2023,MONSTER,海 鳗,MONSTER-海 鳗,1
+2024,MONSTER,海洋混混,MONSTER-海洋混混,5
+2025,MONSTER,涅奥,MONSTER-涅奥,1
+2026,MONSTER,淤泥旋螺,MONSTER-淤泥旋螺,1
+2027,MONSTER,潘多拉魔盒,MONSTER-潘多拉魔盒,1
+2028,MONSTER,潦草急就,MONSTER-潦草急就,3
+2029,MONSTER,瀑布巨兽,MONSTER-瀑布巨兽,14
+2030,MONSTER,火箭,MONSTER-火箭,2
+2031,MONSTER,灵 堡 垒,MONSTER-灵 堡 垒,1
+2032,MONSTER,灵 术 士,MONSTER-灵 术 士,1
+2033,MONSTER,灵体,MONSTER-灵体,4
+2034,MONSTER,灵魂,MONSTER-灵魂,8
+2035,MONSTER,灾祸,MONSTER-灾祸,1
+2036,MONSTER,炼金箱,MONSTER-炼金箱,1
+2037,MONSTER,爬,MONSTER-爬,1
+2038,MONSTER,物,MONSTER-物,1
+2039,MONSTER,特,MONSTER-特,1
+2040,MONSTER,狂 战,MONSTER-狂 战,1
+2041,MONSTER,狂怒,MONSTER-狂怒,1
+2042,MONSTER,狗,MONSTER-狗,1
+2043,MONSTER,猎 宝 杀 手,MONSTER-猎 宝 杀 手,1
+2044,MONSTER,猎人杀手,MONSTER-猎人杀手,379
+2045,MONSTER,猛 虎,MONSTER-猛 虎,1
+2046,MONSTER,猛扑,MONSTER-猛扑,8
+2047,MONSTER,猫头鹰法官,MONSTER-猫头鹰法官,2
+2048,MONSTER,玩 家 杀 手,MONSTER-玩 家 杀 手,1
+2049,MONSTER,球,MONSTER-球,2
+2050,MONSTER,瓶中精灵,MONSTER-瓶中精灵,10
+2051,MONSTER,生 虫,MONSTER-生 虫,2
+2052,MONSTER,甲 壳 虫,MONSTER-甲 壳 虫,1
+2053,MONSTER,电球头,MONSTER-电球头,5
+2054,MONSTER,疗,MONSTER-疗,1
+2055,MONSTER,疗 箱,MONSTER-疗 箱,1
+2056,MONSTER,瘴,MONSTER-瘴,1
+2057,MONSTER,白兽雕像,MONSTER-白兽雕像,3
+2058,MONSTER,直飞产卵虫,MONSTER-直飞产卵虫,2
+2059,MONSTER,看,MONSTER-看,1
+2060,MONSTER,真,MONSTER-真,1
+2061,MONSTER,知,MONSTER-知,1
+2062,MONSTER,知 识 树,MONSTER-知 识 树,1
+2063,MONSTER,知识恶魔,MONSTER-知识恶魔,23
+2064,MONSTER,硫磺,MONSTER-硫磺,4
+2065,MONSTER,碎 纸 机,MONSTER-碎 纸 机,1
+2066,MONSTER,神化,MONSTER-神化,1
+2067,MONSTER,米,MONSTER-米,1
+2068,MONSTER,精准,MONSTER-精准,2
+2069,MONSTER,红,MONSTER-红,2
+2070,MONSTER,红 粉,MONSTER-红 粉,1
+2071,MONSTER,红 粉 骷,MONSTER-红 粉 骷,1
+2072,MONSTER,红 色,MONSTER-红 色,2
+2073,MONSTER,纸蛙,MONSTER-纸蛙,5
+2074,MONSTER,组装师,MONSTER-组装师,4
+2075,MONSTER,绿,MONSTER-绿,1
+2076,MONSTER,群,MONSTER-群,3
+2077,MONSTER,群蛇形态,MONSTER-群蛇形态,1
+2078,MONSTER,者,MONSTER-者,15
+2079,MONSTER,肯 兽,MONSTER-肯 兽,1
+2080,MONSTER,胃,MONSTER-胃,1
+2081,MONSTER,胧光怪,MONSTER-胧光怪,6
+2082,MONSTER,腌,MONSTER-腌,2
+2083,MONSTER,船 雾 杀 手,MONSTER-船 雾 杀 手,1
+2084,MONSTER,芬 香 蘑,MONSTER-芬 香 蘑,1
+2085,MONSTER,花园幽灵鳗,MONSTER-花园幽灵鳗,3
+2086,MONSTER,草 人,MONSTER-草 人,1
+2087,MONSTER,蕨,MONSTER-蕨,2
+2088,MONSTER,虚空,MONSTER-虚空,2
+2089,MONSTER,虱虫之祖,MONSTER-虱虫之祖,1
+2090,MONSTER,蚌,MONSTER-蚌,1
+2091,MONSTER,蛆 王,MONSTER-蛆 王,1
+2092,MONSTER,蛇咬,MONSTER-蛇咬,2
+2093,MONSTER,蛮兽,MONSTER-蛮兽,3
+2094,MONSTER,蜂 巢,MONSTER-蜂 巢,1
+2095,MONSTER,蜂 巢 人,MONSTER-蜂 巢 人,1
+2096,MONSTER,蜂 巢 骑 士,MONSTER-蜂 巢 骑 士,1
+2097,MONSTER,蜂 怪,MONSTER-蜂 怪,1
+2098,MONSTER,蜂 爹,MONSTER-蜂 爹,2
+2099,MONSTER,蜂群术士,MONSTER-蜂群术士,146
+2100,MONSTER,蜜 蜂,MONSTER-蜜 蜂,5
+2101,MONSTER,蜜 蜂 人,MONSTER-蜜 蜂 人,6
+2102,MONSTER,蜜 蜂 小,MONSTER-蜜 蜂 小,1
+2103,MONSTER,蜥蜴尾巴,MONSTER-蜥蜴尾巴,25
+2104,MONSTER,蝶,MONSTER-蝶,1
+2105,MONSTER,蠕 虫,MONSTER-蠕 虫,1
+2106,MONSTER,触 手,MONSTER-触 手,1
+2107,MONSTER,试,MONSTER-试,1
+2108,MONSTER,诺,MONSTER-诺,1
+2109,MONSTER,贝,MONSTER-贝,1
+2110,MONSTER,贝 利 亚,MONSTER-贝 利 亚,1
+2111,MONSTER,财 宝,MONSTER-财 宝,1
+2112,MONSTER,超 人,MONSTER-超 人,1
+2113,MONSTER,达 芬,MONSTER-达 芬,1
+2114,MONSTER,运气很好的对局,MONSTER-运气很好的对局,1
+2115,MONSTER,迪,MONSTER-迪,1
+2116,MONSTER,迷雾,MONSTER-迷雾,2
+2117,MONSTER,野 猪 骑,MONSTER-野 猪 骑,1
+2118,MONSTER,钻 地 虫,MONSTER-钻 地 虫,1
+2119,MONSTER,铁棒,MONSTER-铁棒,1
+2120,MONSTER,铁甲战士,MONSTER-铁甲战士,4
+2121,MONSTER,锚 灯,MONSTER-锚 灯,1
+2122,MONSTER,闪 光 虫,MONSTER-闪 光 虫,1
+2123,MONSTER,阿,MONSTER-阿,1
+2124,MONSTER,陇,MONSTER-陇,1
+2125,MONSTER,陇 光 怪,MONSTER-陇 光 怪,2
+2126,MONSTER,雀,MONSTER-雀,1
+2127,MONSTER,雾 怪,MONSTER-雾 怪,1
+2128,MONSTER,霸 道 灯 笼,MONSTER-霸 道 灯 笼,1
+2129,MONSTER,青 蝶,MONSTER-青 蝶,1
+2130,MONSTER,青蛙骑士,MONSTER-青蛙骑士,4
+2131,MONSTER,静默猎手,MONSTER-静默猎手,11
+2132,MONSTER,鞘 翅 目 甲 壳 虫,MONSTER-鞘 翅 目 甲 壳 虫,1
+2133,MONSTER,领主阳伞,MONSTER-领主阳伞,3
+2134,MONSTER,领域,MONSTER-领域,4
+2135,MONSTER,马 拉 松,MONSTER-马 拉 松,1
+2136,MONSTER,骇鳗,MONSTER-骇鳗,11
+2137,MONSTER,骑,MONSTER-骑,1
+2138,MONSTER,骷 髅 女 孩,MONSTER-骷 髅 女 孩,1
+2139,MONSTER,髅,MONSTER-髅,2
+2140,MONSTER,髅 女,MONSTER-髅 女,1
+2141,MONSTER,髅 幽 灵,MONSTER-髅 幽 灵,1
+2142,MONSTER,髅 王,MONSTER-髅 王,1
+2143,MONSTER,鬼祟,MONSTER-鬼祟,1
+2144,MONSTER,鱼,MONSTER-鱼,1
+2145,MONSTER,鳗 鞭,MONSTER-鳗 鞭,1
+2146,MONSTER,鸟,MONSTER-鸟,2
+2147,MONSTER,鸟 人,MONSTER-鸟 人,1
+2148,MONSTER,鸟 面 翁,MONSTER-鸟 面 翁,1
+2149,MONSTER,鸡 煲 杀 手,MONSTER-鸡 煲 杀 手,1
+2150,MONSTER,鸿,MONSTER-鸿,1
+2151,MONSTER,鹿,MONSTER-鹿,1
+2152,MONSTER,黄 蜂,MONSTER-黄 蜂,1
+2153,MONSTER,黄 蜂 人,MONSTER-黄 蜂 人,1
+2154,MONSTER,黄 蜂 罐 头,MONSTER-黄 蜂 罐 头,1
+2155,MONSTER,黑 雾,MONSTER-黑 雾,2
+2156,MONSTER,黑暗之拥,MONSTER-黑暗之拥,1
+2157,POTION,灾祸,POTION-灾祸,358
+2158,PRODUCER,8,PRODUCER-8,23
+2159,PRODUCER,ANTHONY,PRODUCER-ANTHONY,6548
+2160,PRODUCER,a,PRODUCER-a,7
+2161,PRODUCER,÷,PRODUCER-÷,6
+2162,PRODUCER,克隆,PRODUCER-克隆,1
+2163,PRODUCER,八,PRODUCER-八,2
+2164,PRODUCER,兰,PRODUCER-兰,1
+2165,PRODUCER,吊杀,PRODUCER-吊杀,1
+2166,PRODUCER,坦克斯,PRODUCER-坦克斯,1
+2167,PRODUCER,安 8 分 线,PRODUCER-安 8 分 线,1
+2168,PRODUCER,安 ÷,PRODUCER-安 ÷,5
+2169,PRODUCER,安 ⑧,PRODUCER-安 ⑧,1
+2170,PRODUCER,安 ➗,PRODUCER-安 ➗,2
+2171,PRODUCER,安 三 分 钱,PRODUCER-安 三 分 钱,1
+2172,PRODUCER,安 东 星,PRODUCER-安 东 星,1
+2173,PRODUCER,安 东 森,PRODUCER-安 东 森,1
+2174,PRODUCER,安 东 爷,PRODUCER-安 东 爷,1
+2175,PRODUCER,安 东 狗,PRODUCER-安 东 狗,1
+2176,PRODUCER,安 八 分 中,PRODUCER-安 八 分 中,1
+2177,PRODUCER,安 八 分 前,PRODUCER-安 八 分 前,2
+2178,PRODUCER,安 八 分 线,PRODUCER-安 八 分 线,1
+2179,PRODUCER,安 八 安,PRODUCER-安 八 安,1
+2180,PRODUCER,安 八 方 钱,PRODUCER-安 八 方 钱,1
+2181,PRODUCER,安 分 8,PRODUCER-安 分 8,1
+2182,PRODUCER,安 初,PRODUCER-安 初,1
+2183,PRODUCER,安 别,PRODUCER-安 别,1
+2184,PRODUCER,安 多 尼,PRODUCER-安 多 尼,1
+2185,PRODUCER,安 太,PRODUCER-安 太,1
+2186,PRODUCER,安 就,PRODUCER-安 就,1
+2187,PRODUCER,安 慕 希,PRODUCER-安 慕 希,2
+2188,PRODUCER,安 慕 斯,PRODUCER-安 慕 斯,1
+2189,PRODUCER,安 母,PRODUCER-安 母,1
+2190,PRODUCER,安 母 熄,PRODUCER-安 母 熄,1
+2191,PRODUCER,安 马,PRODUCER-安 马,3
+2192,PRODUCER,安 马 牺,PRODUCER-安 马 牺,1
+2193,PRODUCER,安 🐴 分 钱,PRODUCER-安 🐴 分 钱,1
+2194,PRODUCER,安爸坟前（骂人）,PRODUCER-安爸坟前（骂人）,636
+2195,PRODUCER,尼,PRODUCER-尼,11
+2196,PRODUCER,索,PRODUCER-索,1
+2197,PRODUCER,迪,PRODUCER-迪,1
+2198,PRODUCER,钱,PRODUCER-钱,3
+2199,RELIC,STS2,RELIC-STS2,1
+2200,RELIC,÷,RELIC-÷,1
+2201,RELIC,不休陀螺,RELIC-不休陀螺,45
+2202,RELIC,不安油灯,RELIC-不安油灯,2
+2203,RELIC,丝 木,RELIC-丝 木,1
+2204,RELIC,云,RELIC-云,1
+2205,RELIC,五轮书,RELIC-五轮书,1
+2206,RELIC,亡灵契约师,RELIC-亡灵契约师,15
+2207,RELIC,休,RELIC-休,1
+2208,RELIC,低语耳环,RELIC-低语耳环,10
+2209,RELIC,余像,RELIC-余像,2
+2210,RELIC,佛珠手链,RELIC-佛珠手链,2
+2211,RELIC,佩尔,RELIC-佩尔,2
+2212,RELIC,佩尔之翼,RELIC-佩尔之翼,1
+2213,RELIC,偷窃草蜢,RELIC-偷窃草蜢,6
+2214,RELIC,克隆,RELIC-克隆,19
+2215,RELIC,具,RELIC-具,2
+2216,RELIC,冰川,RELIC-冰川,1
+2217,RELIC,冰淇淋,RELIC-冰淇淋,5
+2218,RELIC,凡庸,RELIC-凡庸,2
+2219,RELIC,刀 布,RELIC-刀 布,1
+2220,RELIC,切肉刀,RELIC-切肉刀,4
+2221,RELIC,初,RELIC-初,1
+2222,RELIC,利爪,RELIC-利爪,1
+2223,RELIC,剑柄打击,RELIC-剑柄打击,1
+2224,RELIC,勾 石,RELIC-勾 石,1
+2225,RELIC,化学物X,RELIC-化学物X,1
+2226,RELIC,南瓜蜡烛,RELIC-南瓜蜡烛,1
+2227,RELIC,卷轴箱,RELIC-卷轴箱,1
+2228,RELIC,原初之爪,RELIC-原初之爪,1
+2229,RELIC,咖 啡 杯,RELIC-咖 啡 杯,1
+2230,RELIC,器,RELIC-器,3
+2231,RELIC,圆 环,RELIC-圆 环,1
+2232,RELIC,圆 球,RELIC-圆 球,1
+2233,RELIC,圾,RELIC-圾,3
+2234,RELIC,墨宝,RELIC-墨宝,1
+2235,RELIC,墨影,RELIC-墨影,2
+2236,RELIC,壶铃,RELIC-壶铃,1
+2237,RELIC,大奖,RELIC-大奖,2
+2238,RELIC,大蘑菇,RELIC-大蘑菇,23
+2239,RELIC,套,RELIC-套,3
+2240,RELIC,女王,RELIC-女王,1
+2241,RELIC,妄,RELIC-妄,1
+2242,RELIC,嫩,RELIC-嫩,1
+2243,RELIC,宾邦,RELIC-宾邦,1
+2244,RELIC,小 红,RELIC-小 红,1
+2245,RELIC,小 蘑 菇,RELIC-小 蘑 菇,1
+2246,RELIC,小刀,RELIC-小刀,2
+2247,RELIC,小提琴,RELIC-小提琴,11
+2248,RELIC,尖啸,RELIC-尖啸,1
+2249,RELIC,尾,RELIC-尾,1
+2250,RELIC,居,RELIC-居,1
+2251,RELIC,履,RELIC-履,1
+2252,RELIC,岩 浆,RELIC-岩 浆,1
+2253,RELIC,岩石铠甲,RELIC-岩石铠甲,1
+2254,RELIC,工具箱,RELIC-工具箱,1
+2255,RELIC,巨大扭蛋,RELIC-巨大扭蛋,2
+2256,RELIC,巨石,RELIC-巨石,20
+2257,RELIC,巨镰,RELIC-巨镰,1
+2258,RELIC,带,RELIC-带,1
+2259,RELIC,幻景,RELIC-幻景,5
+2260,RELIC,异蛇之油,RELIC-异蛇之油,1
+2261,RELIC,异蛇头骨,RELIC-异蛇头骨,2
+2262,RELIC,异蛙寄生虫,RELIC-异蛙寄生虫,1
+2263,RELIC,弹回,RELIC-弹回,3
+2264,RELIC,弹跳药瓶,RELIC-弹跳药瓶,1
+2265,RELIC,彗星,RELIC-彗星,2
+2266,RELIC,怀表,RELIC-怀表,1
+2267,RELIC,愚行,RELIC-愚行,1
+2268,RELIC,戒,RELIC-戒,3
+2269,RELIC,打击木偶,RELIC-打击木偶,2
+2270,RELIC,捞 木,RELIC-捞 木,1
+2271,RELIC,摇 曳,RELIC-摇 曳,2
+2272,RELIC,故障机器人,RELIC-故障机器人,1
+2273,RELIC,文 具,RELIC-文 具,1
+2274,RELIC,方,RELIC-方,1
+2275,RELIC,无厌沙虫,RELIC-无厌沙虫,1
+2276,RELIC,星 船,RELIC-星 船,1
+2277,RELIC,星盘,RELIC-星盘,1
+2278,RELIC,晷,RELIC-晷,1
+2279,RELIC,暴涨,RELIC-暴涨,1
+2280,RELIC,曳,RELIC-曳,1
+2281,RELIC,曼 波,RELIC-曼 波,1
+2282,RELIC,木 琴,RELIC-木 琴,1
+2283,RELIC,未掘宝石,RELIC-未掘宝石,8
+2284,RELIC,杖,RELIC-杖,7
+2285,RELIC,树,RELIC-树,1
+2286,RELIC,树 枝,RELIC-树 枝,1
+2287,RELIC,棋子,RELIC-棋子,1
+2288,RELIC,残影,RELIC-残影,2
+2289,RELIC,残杀千足虫,RELIC-残杀千足虫,1
+2290,RELIC,毒药水,RELIC-毒药水,3
+2291,RELIC,毛,RELIC-毛,2
+2292,RELIC,水银沙漏,RELIC-水银沙漏,2
+2293,RELIC,永冻冰晶,RELIC-永冻冰晶,1
+2294,RELIC,汽,RELIC-汽,1
+2295,RELIC,沙堡,RELIC-沙堡,5
+2296,RELIC,波纹水盆,RELIC-波纹水盆,1
+2297,RELIC,流星雨,RELIC-流星雨,1
+2298,RELIC,浮木,RELIC-浮木,240
+2299,RELIC,海,RELIC-海,1
+2300,RELIC,海 带,RELIC-海 带,1
+2301,RELIC,海 绵,RELIC-海 绵,1
+2302,RELIC,海 藻,RELIC-海 藻,1
+2303,RELIC,淇,RELIC-淇,1
+2304,RELIC,添水,RELIC-添水,6
+2305,RELIC,滚 木,RELIC-滚 木,4
+2306,RELIC,滚石,RELIC-滚石,3
+2307,RELIC,潘 多,RELIC-潘 多,3
+2308,RELIC,潦草急就,RELIC-潦草急就,2
+2309,RELIC,激,RELIC-激,1
+2310,RELIC,灯笼,RELIC-灯笼,7
+2311,RELIC,炼,RELIC-炼,1
+2312,RELIC,烘焙手套,RELIC-烘焙手套,1
+2313,RELIC,烟 雾,RELIC-烟 雾,1
+2314,RELIC,烟囱,RELIC-烟囱,4
+2315,RELIC,熔岩石,RELIC-熔岩石,2
+2316,RELIC,熔炉,RELIC-熔炉,3
+2317,RELIC,爪击,RELIC-爪击,3
+2318,RELIC,牡,RELIC-牡,1
+2319,RELIC,猛 虎,RELIC-猛 虎,1
+2320,RELIC,玩具盒,RELIC-玩具盒,1
+2321,RELIC,玻 璃 球,RELIC-玻 璃 球,2
+2322,RELIC,珊 瑚,RELIC-珊 瑚,1
+2323,RELIC,珠 球,RELIC-珠 球,1
+2324,RELIC,球,RELIC-球,4
+2325,RELIC,琴,RELIC-琴,2
+2326,RELIC,瓶,RELIC-瓶,2
+2327,RELIC,电球头,RELIC-电球头,1
+2328,RELIC,白银熔炉,RELIC-白银熔炉,1
+2329,RELIC,盒,RELIC-盒,4
+2330,RELIC,石 甲 虫,RELIC-石 甲 虫,1
+2331,RELIC,硫磺,RELIC-硫磺,6
+2332,RELIC,祭品,RELIC-祭品,1
+2333,RELIC,空鸟笼,RELIC-空鸟笼,4
+2334,RELIC,笔,RELIC-笔,1
+2335,RELIC,箭雨,RELIC-箭雨,2
+2336,RELIC,簧,RELIC-簧,1
+2337,RELIC,粟 壳,RELIC-粟 壳,1
+2338,RELIC,糕,RELIC-糕,1
+2339,RELIC,红 牛,RELIC-红 牛,1
+2340,RELIC,罐,RELIC-罐,1
+2341,RELIC,翼,RELIC-翼,1
+2342,RELIC,肉盾,RELIC-肉盾,3
+2343,RELIC,肥 鲨,RELIC-肥 鲨,1
+2344,RELIC,肮脏地毯,RELIC-肮脏地毯,1
+2345,RELIC,胶,RELIC-胶,1
+2346,RELIC,腌,RELIC-腌,1
+2347,RELIC,臂甲,RELIC-臂甲,18
+2348,RELIC,臭 石,RELIC-臭 石,1
+2349,RELIC,船,RELIC-船,1
+2350,RELIC,色,RELIC-色,6
+2351,RELIC,色 女,RELIC-色 女,1
+2352,RELIC,色 粘,RELIC-色 粘,1
+2353,RELIC,花,RELIC-花,1
+2354,RELIC,芳香蘑菇,RELIC-芳香蘑菇,2
+2355,RELIC,蒸,RELIC-蒸,1
+2356,RELIC,蒸 蚌,RELIC-蒸 蚌,3
+2357,RELIC,藻,RELIC-藻,1
+2358,RELIC,蘑,RELIC-蘑,1
+2359,RELIC,虎,RELIC-虎,10
+2360,RELIC,蚝,RELIC-蚝,1
+2361,RELIC,蛋,RELIC-蛋,1
+2362,RELIC,蜡,RELIC-蜡,2
+2363,RELIC,蜥蜴尾巴,RELIC-蜥蜴尾巴,39
+2364,RELIC,蝶,RELIC-蝶,3
+2365,RELIC,袋,RELIC-袋,3
+2366,RELIC,诺奴佩普,RELIC-诺奴佩普,1
+2367,RELIC,贵 蕨 草,RELIC-贵 蕨 草,1
+2368,RELIC,轰鸣海螺,RELIC-轰鸣海螺,1
+2369,RELIC,轴,RELIC-轴,1
+2370,RELIC,迪,RELIC-迪,3
+2371,RELIC,迷雾,RELIC-迷雾,6
+2372,RELIC,通过抽卡达成的一种打牌模式,RELIC-通过抽卡达成的一种打牌模式,2
+2373,RELIC,重锤,RELIC-重锤,2
+2374,RELIC,金 箍 棒,RELIC-金 箍 棒,1
+2375,RELIC,金刚杵,RELIC-金刚杵,2
+2376,RELIC,金斧,RELIC-金斧,4
+2377,RELIC,针,RELIC-针,1
+2378,RELIC,钨合金棍,RELIC-钨合金棍,1
+2379,RELIC,钻石头冠,RELIC-钻石头冠,2
+2380,RELIC,铁棒,RELIC-铁棒,4
+2381,RELIC,铐,RELIC-铐,1
+2382,RELIC,铲子,RELIC-铲子,3
+2383,RELIC,锁 链,RELIC-锁 链,1
+2384,RELIC,锈 钢 盆,RELIC-锈 钢 盆,1
+2385,RELIC,锯,RELIC-锯,1
+2386,RELIC,镜,RELIC-镜,2
+2387,RELIC,镜 子,RELIC-镜 子,1
+2388,RELIC,阳,RELIC-阳,2
+2389,RELIC,陨石打击,RELIC-陨石打击,1
+2390,RELIC,雏,RELIC-雏,1
+2391,RELIC,雪 花,RELIC-雪 花,1
+2392,RELIC,雷暴,RELIC-雷暴,1
+2393,RELIC,雾菇,RELIC-雾菇,4
+2394,RELIC,面包,RELIC-面包,2
+2395,RELIC,音乐盒,RELIC-音乐盒,1
+2396,RELIC,顶,RELIC-顶,2
+2397,RELIC,领主阳伞,RELIC-领主阳伞,10
+2398,RELIC,风箱,RELIC-风箱,3
+2399,RELIC,飞镖,RELIC-飞镖,4
+2400,RELIC,食,RELIC-食,1
+2401,RELIC,餐券,RELIC-餐券,1
+2402,RELIC,饕 餮,RELIC-饕 餮,1
+2403,RELIC,首,RELIC-首,2
+2404,RELIC,香,RELIC-香,1
+2405,RELIC,骇鳗,RELIC-骇鳗,5
+2406,RELIC,骷 髅 架,RELIC-骷 髅 架,1
+2407,RELIC,髅,RELIC-髅,13
+2408,RELIC,魔 盒,RELIC-魔 盒,1
+2409,RELIC,魔 镜,RELIC-魔 镜,2
+2410,RELIC,鸟,RELIC-鸟,1
+2411,RELIC,鸡 爪 阳 伞,RELIC-鸡 爪 阳 伞,1
+2412,RELIC,黄金罗盘,RELIC-黄金罗盘,4
+2413,RELIC,黑 龙,RELIC-黑 龙,1
+2414,RELIC,鼻 涕,RELIC-鼻 涕,1
+2415,RELIC,齿 轮,RELIC-齿 轮,1
+2416,SLANG_ARCHETYPE,##ann,SLANG_ARCHETYPE-##ann,1
+2417,SLANG_ARCHETYPE,##cost,SLANG_ARCHETYPE-##cost,1
+2418,SLANG_ARCHETYPE,##inarow,SLANG_ARCHETYPE-##inarow,1
+2419,SLANG_ARCHETYPE,##l,SLANG_ARCHETYPE-##l,1
+2420,SLANG_ARCHETYPE,##lr,SLANG_ARCHETYPE-##lr,1
+2421,SLANG_ARCHETYPE,##nity,SLANG_ARCHETYPE-##nity,4
+2422,SLANG_ARCHETYPE,##nos,SLANG_ARCHETYPE-##nos,4
+2423,SLANG_ARCHETYPE,##nosl,SLANG_ARCHETYPE-##nosl,12
+2424,SLANG_ARCHETYPE,##ros,SLANG_ARCHETYPE-##ros,1
+2425,SLANG_ARCHETYPE,##sse,SLANG_ARCHETYPE-##sse,1
+2426,SLANG_ARCHETYPE,##tro,SLANG_ARCHETYPE-##tro,2
+2427,SLANG_ARCHETYPE,1m,SLANG_ARCHETYPE-1m,1
+2428,SLANG_ARCHETYPE,ANTHONY,SLANG_ARCHETYPE-ANTHONY,1
+2429,SLANG_ARCHETYPE,STS2,SLANG_ARCHETYPE-STS2,2
+2430,SLANG_ARCHETYPE,ofweek,SLANG_ARCHETYPE-ofweek,1
+2431,SLANG_ARCHETYPE,qe,SLANG_ARCHETYPE-qe,1
+2432,SLANG_ARCHETYPE,s,SLANG_ARCHETYPE-s,2
+2433,SLANG_ARCHETYPE,save load,SLANG_ARCHETYPE-save load,12
+2434,SLANG_ARCHETYPE,÷,SLANG_ARCHETYPE-÷,1
+2435,SLANG_ARCHETYPE,÷ 塔,SLANG_ARCHETYPE-÷ 塔,1
+2436,SLANG_ARCHETYPE,一回合无限次数出牌,SLANG_ARCHETYPE-一回合无限次数出牌,3029
+2437,SLANG_ARCHETYPE,不休陀螺,SLANG_ARCHETYPE-不休陀螺,1
+2438,SLANG_ARCHETYPE,不起盾靠血量硬抗伤害,SLANG_ARCHETYPE-不起盾靠血量硬抗伤害,54
+2439,SLANG_ARCHETYPE,储君,SLANG_ARCHETYPE-储君,1
+2440,SLANG_ARCHETYPE,八,SLANG_ARCHETYPE-八,1
+2441,SLANG_ARCHETYPE,典,SLANG_ARCHETYPE-典,1
+2442,SLANG_ARCHETYPE,冀 拔,SLANG_ARCHETYPE-冀 拔,1
+2443,SLANG_ARCHETYPE,冥 刻,SLANG_ARCHETYPE-冥 刻,2
+2444,SLANG_ARCHETYPE,切割,SLANG_ARCHETYPE-切割,1
+2445,SLANG_ARCHETYPE,删 卡,SLANG_ARCHETYPE-删 卡,1
+2446,SLANG_ARCHETYPE,删 档,SLANG_ARCHETYPE-删 档,3
+2447,SLANG_ARCHETYPE,删 计,SLANG_ARCHETYPE-删 计,1
+2448,SLANG_ARCHETYPE,删除门扉,SLANG_ARCHETYPE-删除门扉,156
+2449,SLANG_ARCHETYPE,剥夺,SLANG_ARCHETYPE-剥夺,1
+2450,SLANG_ARCHETYPE,劈,SLANG_ARCHETYPE-劈,1
+2451,SLANG_ARCHETYPE,动量,SLANG_ARCHETYPE-动量,1
+2452,SLANG_ARCHETYPE,升级卡牌,SLANG_ARCHETYPE-升级卡牌,536
+2453,SLANG_ARCHETYPE,否,SLANG_ARCHETYPE-否,1
+2454,SLANG_ARCHETYPE,场,SLANG_ARCHETYPE-场,1
+2455,SLANG_ARCHETYPE,壁垒,SLANG_ARCHETYPE-壁垒,1
+2456,SLANG_ARCHETYPE,天 条,SLANG_ARCHETYPE-天 条,1
+2457,SLANG_ARCHETYPE,安爸坟前（骂人）,SLANG_ARCHETYPE-安爸坟前（骂人）,4
+2458,SLANG_ARCHETYPE,寸 止,SLANG_ARCHETYPE-寸 止,2
+2459,SLANG_ARCHETYPE,対,SLANG_ARCHETYPE-対,1
+2460,SLANG_ARCHETYPE,尼,SLANG_ARCHETYPE-尼,1
+2461,SLANG_ARCHETYPE,异螨,SLANG_ARCHETYPE-异螨,2
+2462,SLANG_ARCHETYPE,引火,SLANG_ARCHETYPE-引火,7
+2463,SLANG_ARCHETYPE,愤怒,SLANG_ARCHETYPE-愤怒,1
+2464,SLANG_ARCHETYPE,戈,SLANG_ARCHETYPE-戈,2
+2465,SLANG_ARCHETYPE,扩容,SLANG_ARCHETYPE-扩容,1
+2466,SLANG_ARCHETYPE,抛,SLANG_ARCHETYPE-抛,1
+2467,SLANG_ARCHETYPE,护卫,SLANG_ARCHETYPE-护卫,1
+2468,SLANG_ARCHETYPE,挠 弹,SLANG_ARCHETYPE-挠 弹,1
+2469,SLANG_ARCHETYPE,挡,SLANG_ARCHETYPE-挡,7
+2470,SLANG_ARCHETYPE,挡 牌,SLANG_ARCHETYPE-挡 牌,1
+2471,SLANG_ARCHETYPE,撕碎,SLANG_ARCHETYPE-撕碎,1
+2472,SLANG_ARCHETYPE,敲 删,SLANG_ARCHETYPE-敲 删,1
+2473,SLANG_ARCHETYPE,敲 钟,SLANG_ARCHETYPE-敲 钟,1
+2474,SLANG_ARCHETYPE,敲 锣,SLANG_ARCHETYPE-敲 锣,1
+2475,SLANG_ARCHETYPE,星尘,SLANG_ARCHETYPE-星尘,1
+2476,SLANG_ARCHETYPE,暴涨,SLANG_ARCHETYPE-暴涨,1
+2477,SLANG_ARCHETYPE,杂技,SLANG_ARCHETYPE-杂技,1
+2478,SLANG_ARCHETYPE,条,SLANG_ARCHETYPE-条,3
+2479,SLANG_ARCHETYPE,柱,SLANG_ARCHETYPE-柱,1
+2480,SLANG_ARCHETYPE,栓 条,SLANG_ARCHETYPE-栓 条,2
+2481,SLANG_ARCHETYPE,格 挡 牌,SLANG_ARCHETYPE-格 挡 牌,1
+2482,SLANG_ARCHETYPE,止,SLANG_ARCHETYPE-止,1
+2483,SLANG_ARCHETYPE,武装,SLANG_ARCHETYPE-武装,1
+2484,SLANG_ARCHETYPE,永,SLANG_ARCHETYPE-永,7
+2485,SLANG_ARCHETYPE,永 删,SLANG_ARCHETYPE-永 删,1
+2486,SLANG_ARCHETYPE,永 逐 塔 扉,SLANG_ARCHETYPE-永 逐 塔 扉,1
+2487,SLANG_ARCHETYPE,永 除 塔 菲,SLANG_ARCHETYPE-永 除 塔 菲,3
+2488,SLANG_ARCHETYPE,永 雏 塔 扉,SLANG_ARCHETYPE-永 雏 塔 扉,1
+2489,SLANG_ARCHETYPE,没抽到好牌,SLANG_ARCHETYPE-没抽到好牌,674
+2490,SLANG_ARCHETYPE,洛,SLANG_ARCHETYPE-洛,2
+2491,SLANG_ARCHETYPE,灯笼,SLANG_ARCHETYPE-灯笼,1
+2492,SLANG_ARCHETYPE,煤灰,SLANG_ARCHETYPE-煤灰,1
+2493,SLANG_ARCHETYPE,牢,SLANG_ARCHETYPE-牢,1
+2494,SLANG_ARCHETYPE,狗 环,SLANG_ARCHETYPE-狗 环,1
+2495,SLANG_ARCHETYPE,申,SLANG_ARCHETYPE-申,1
+2496,SLANG_ARCHETYPE,破 抽,SLANG_ARCHETYPE-破 抽,1
+2497,SLANG_ARCHETYPE,破击,SLANG_ARCHETYPE-破击,3
+2498,SLANG_ARCHETYPE,碟,SLANG_ARCHETYPE-碟,1
+2499,SLANG_ARCHETYPE,移除卡牌,SLANG_ARCHETYPE-移除卡牌,935
+2500,SLANG_ARCHETYPE,穹,SLANG_ARCHETYPE-穹,1
+2501,SLANG_ARCHETYPE,粹,SLANG_ARCHETYPE-粹,2
+2502,SLANG_ARCHETYPE,纱 暖,SLANG_ARCHETYPE-纱 暖,1
+2503,SLANG_ARCHETYPE,胜 牌,SLANG_ARCHETYPE-胜 牌,1
+2504,SLANG_ARCHETYPE,艰难的对局,SLANG_ARCHETYPE-艰难的对局,3408
+2505,SLANG_ARCHETYPE,芒果,SLANG_ARCHETYPE-芒果,7
+2506,SLANG_ARCHETYPE,菲,SLANG_ARCHETYPE-菲,2
+2507,SLANG_ARCHETYPE,蕾,SLANG_ARCHETYPE-蕾,2
+2508,SLANG_ARCHETYPE,虚空,SLANG_ARCHETYPE-虚空,2
+2509,SLANG_ARCHETYPE,蠕 神,SLANG_ARCHETYPE-蠕 神,1
+2510,SLANG_ARCHETYPE,赢一局游戏的概率,SLANG_ARCHETYPE-赢一局游戏的概率,481
+2511,SLANG_ARCHETYPE,轰击,SLANG_ARCHETYPE-轰击,1
+2512,SLANG_ARCHETYPE,运气很好的对局,SLANG_ARCHETYPE-运气很好的对局,271
+2513,SLANG_ARCHETYPE,通过抽卡达成的一种打牌模式,SLANG_ARCHETYPE-通过抽卡达成的一种打牌模式,1091
+2514,SLANG_ARCHETYPE,铄 玛,SLANG_ARCHETYPE-铄 玛,1
+2515,SLANG_ARCHETYPE,链,SLANG_ARCHETYPE-链,1
+2516,SLANG_ARCHETYPE,门扉缔造者,SLANG_ARCHETYPE-门扉缔造者,29
+2517,SLANG_ARCHETYPE,阀,SLANG_ARCHETYPE-阀,1
+2518,SLANG_ARCHETYPE,雀,SLANG_ARCHETYPE-雀,2
+2519,SLANG_ARCHETYPE,霸权,SLANG_ARCHETYPE-霸权,1
+2520,SLANG_ARCHETYPE,飞跃,SLANG_ARCHETYPE-飞跃,2
+2521,SLANG_ARCHETYPE,鬼 图,SLANG_ARCHETYPE-鬼 图,1
+2522,SLANG_ARCHETYPE,黑 环,SLANG_ARCHETYPE-黑 环,5
+2523,SLANG_ARCHETYPE,👍,SLANG_ARCHETYPE-👍,1

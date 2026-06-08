@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+venv/
+
+# Logs
+logs/
+agents/logs/
+eval/results/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Models
+model/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+
+# Datasets
+data/
+
+# Env
+.env
